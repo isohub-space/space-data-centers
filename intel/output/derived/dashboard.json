@@ -1,5 +1,5 @@
 {
- "generated": "2026-10-16T16:37:59+00:00",
+ "generated": "2026-12-18T23:41:58+00:00",
  "counts": {
   "sources": 121,
   "by_theme": {
@@ -2827,7 +2827,7 @@
    "id": "indicators",
    "title": "Indicators — dated observations",
    "updated": "2026-10-05",
-   "lede": "The handful of numbers that move the positioning question, kept as **dated observations** so the dashboard can draw them over time. One row per observation; rows are **appended, never edited** (a corrected value is a new row with a note). The weekly sweep adds a row whenever a new source gives a new value for an indicator.",
+   "lede": "The handful of numbers that move the positioning question, kept as **dated observations** so the dashboard can draw them over time. One row per observation; rows are **appended, never edited** (a corrected value is a new row with a note). The monthly sweep adds a row whenever a new source gives a new value for an indicator.",
    "open_items": [
     "Starship flights and payload per flight — append a row per flight",
     "Rideshare price list for 2027",
