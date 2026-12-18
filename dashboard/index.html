@@ -291,7 +291,7 @@ function chapters(D) {
           el("div", { class: "tile" }, el("div", { class: "n" }, (D.indicators || []).length), el("div", { class: "l" }, "indicators tracked"), el("div", { class: "s" }, "dated observations"))),
         panel("Indicators over time", el("p", { class: "note" }, "Each point is a dated observation from a cited source. Sweeps append points; nothing is overwritten."), el("div", { class: "minis" }, (D.indicators || []).map(miniSeries)), el("a", { href: wikiLink("indicators") }, "Indicator observations →")),
         el("div", { class: "grid" },
-          panel("Sources added per sweep", sw.length < 2 ? el("p", { class: "note" }, `History starts with sweep ${sw.length ? sw[0].week : "–"}. Each Monday sweep adds a column.`) : null, sweepColumns(sw)),
+          panel("Sources added per sweep", sw.length < 2 ? el("p", { class: "note" }, `History starts with sweep ${sw.length ? sw[0].week : "–"}. Each monthly sweep adds a column.`) : null, sweepColumns(sw)),
           panel("Captures by theme and sweep", themeHeatmap(sw, themes))),
         last ? panel(`Added in sweep ${last.week}`, el("p", { class: "note" }, `${fresh.length} source${fresh.length === 1 ? "" : "s"}, newest publication first.` + (fresh.length > 15 ? " The full list is under Sources, filtered by this sweep." : "")),
           el("div", {}, fresh.slice(0, 15).map(s => el("div", { class: "src" }, el("div", { class: "d" }, s.date), el("div", {}, el("div", { class: "t" }, el("a", { href: s.url, target: "_blank", rel: "noopener" }, s.title)), el("div", { class: "p" }, s.publisher)))))) : null,
