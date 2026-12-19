@@ -7,7 +7,7 @@ updated: 2026-10-05
 
 The handful of numbers that move the positioning question, kept as **dated observations**
 so the dashboard can draw them over time. One row per observation; rows are **appended,
-never edited** (a corrected value is a new row with a note). The weekly sweep adds a row
+never edited** (a corrected value is a new row with a note). The monthly sweep adds a row
 whenever a new source gives a new value for an indicator.
 
 Columns: `Indicator` is a stable id (lowercase, hyphens); `Date` is `YYYY`, `YYYY-MM` or

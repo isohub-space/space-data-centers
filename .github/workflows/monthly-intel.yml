@@ -1,7 +1,7 @@
-name: weekly-intel
+name: monthly-intel
 
-# Weekly self-update: Claude Code searches the week's news and literature on
-# orbital data centres, writes one raw capture per new source, updates the
+# Monthly self-update: Claude Code searches the news and literature since the
+# last sweep on orbital data centres, writes one raw capture per new source, updates the
 # wiki notes it affects, regenerates the derived dashboard data, and pushes a
 # branch. A later step opens the pull request and dispatches the validate gate
 # on it. A human merges. Nothing lands on main unreviewed.
@@ -13,8 +13,13 @@ name: weekly-intel
 # branch puts the required check on the PR's head commit.
 #
 # Authentication: Workload Identity Federation, no API key secret. The job
-# requests a GitHub OIDC token (permissions: id-token: write) and the action
+# requests a GitHub OIDC token (permissions: id-token: write) and the CLI
 # exchanges it for a short-lived Anthropic token under a federation rule.
+#
+# Billing: scripts/run_sweep.sh calls `claude -p` directly, not through
+# anthropics/claude-code-action. The API credit included with a Claude plan
+# covers `claude -p` but not runs started by that action, which need purchased
+# credit and fail within a second when there is none.
 #
 # Requirements (repository settings):
 #   * Repository variables (Settings → Secrets and variables → Actions →
@@ -39,11 +44,11 @@ name: weekly-intel
 #   * Settings → Actions → General → Workflow permissions → "Allow GitHub
 #     Actions to create and approve pull requests" enabled (the PR is opened
 #     with GITHUB_TOKEN)
-# Manual run: Actions → weekly-intel → Run workflow.
+# Manual run: Actions → monthly-intel → Run workflow.
 
 on:
   schedule:
-    - cron: "17 6 * * 1"   # Mondays 06:17 UTC
+    - cron: "17 6 1 * *"   # the 1st of each month, 06:17 UTC
   workflow_dispatch:
 
 permissions:
@@ -53,13 +58,15 @@ permissions:
   id-token: write
 
 concurrency:
-  group: weekly-intel
+  group: monthly-intel
   cancel-in-progress: false
 
 jobs:
   update:
     runs-on: ubuntu-latest
     timeout-minutes: 90
+    env:
+      CLAUDE_CODE_VERSION: "2.1.353"
     steps:
       - uses: actions/checkout@v4
         with:
@@ -69,33 +76,53 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Compute week label
-        id: week
-        run: echo "label=$(date -u +%G-W%V)" >> "$GITHUB_OUTPUT"
+      # Label = ISO week of the run, as on the dashboard. The search window starts
+      # a week before the newest capture, so a missed run is caught up by the next
+      # one, and is never shorter than 35 days.
+      - name: Compute sweep label and search window
+        id: sweep
+        run: |
+          last="$(grep -h '^captured:' intel/raw/*.md | awk '{print $2}' | sort | tail -1)"
+          since="$(printf '%s\n' "$(date -u -d "$last - 7 days" +%F)" "$(date -u -d '35 days ago' +%F)" | sort | head -1)"
+          {
+            echo "label=$(date -u +%G-W%V)"
+            echo "since=$since"
+            echo "today=$(date -u +%F)"
+          } | tee -a "$GITHUB_OUTPUT"
 
-      - name: Run the weekly intel sweep
-        uses: anthropics/claude-code-action@v1
-        with:
-          anthropic_federation_rule_id: ${{ vars.ANTHROPIC_FEDERATION_RULE_ID }}
-          anthropic_organization_id: ${{ vars.ANTHROPIC_ORGANIZATION_ID }}
-          anthropic_service_account_id: ${{ vars.ANTHROPIC_SERVICE_ACCOUNT_ID }}
-          anthropic_workspace_id: ${{ vars.ANTHROPIC_WORKSPACE_ID }}
-          github_token: ${{ secrets.GITHUB_TOKEN }}
-          claude_args: >-
-            --allowedTools "Read,Write,Edit,Glob,Grep,Bash(python3 scripts/*),Bash(git *),WebSearch,WebFetch"
-            --max-turns 120
-          prompt: |
-            You are the weekly maintainer of this public intelligence vault on orbital
+      - name: Install Claude Code
+        run: |
+          curl -fsSL https://claude.ai/install.sh | bash -s -- "$CLAUDE_CODE_VERSION"
+          echo "$HOME/.local/bin" >> "$GITHUB_PATH"
+
+      - name: Set the commit identity
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+      - name: Run the intel sweep
+        run: scripts/run_sweep.sh
+        env:
+          ANTHROPIC_FEDERATION_RULE_ID: ${{ vars.ANTHROPIC_FEDERATION_RULE_ID }}
+          ANTHROPIC_ORGANIZATION_ID: ${{ vars.ANTHROPIC_ORGANIZATION_ID }}
+          ANTHROPIC_SERVICE_ACCOUNT_ID: ${{ vars.ANTHROPIC_SERVICE_ACCOUNT_ID }}
+          ANTHROPIC_WORKSPACE_ID: ${{ vars.ANTHROPIC_WORKSPACE_ID }}
+          SWEEP_ALLOWED_TOOLS: "Read,Write,Edit,Glob,Grep,Bash(python3 scripts/*),Bash(git *),WebSearch,WebFetch"
+          SWEEP_MAX_TURNS: "300"
+          SWEEP_PROMPT: |
+            You are the monthly maintainer of this public intelligence vault on orbital
             data centres. Read CLAUDE.md first and obey it — in particular the
-            fictitious-entrant framing and the public-safety rule. Week: ${{ steps.week.outputs.label }}.
+            fictitious-entrant framing and the public-safety rule. Sweep: ${{ steps.sweep.outputs.label }}.
+            Today is ${{ steps.sweep.outputs.today }}.
 
             1. Read intel/_index.md, intel/raw/_index.md and the four wiki notes to know
                what is already captured. Never re-capture a URL that already has a note.
                Earlier sweeps may still be unmerged: list them with
-                 git branch -r --list 'origin/intel/weekly-*'
+                 git branch -r --list 'origin/intel/*'
                and treat every URL captured there as already captured too, e.g.
-                 git grep -h '^url:' origin/intel/weekly-<label> -- intel/raw
-            2. Search the past 7–10 days for new primary sources on: orbital / space data
+                 git grep -h '^url:' origin/intel/<branch> -- intel/raw
+            2. Search for new primary sources published since ${{ steps.sweep.outputs.since }}, covering
+               the whole period and not only the latest days, on: orbital / space data
                centres; in-orbit compute and EO edge processing; launch cadence and
                price (Starship, New Glenn, Neutron, rideshare lists); optical ISL and
                relay; funding rounds and FCC/ITU filings of the players in
@@ -121,9 +148,9 @@ jobs:
                  python3 scripts/validate_notes.py
                  python3 scripts/check_public_safe.py
                Fix anything they report. Do not commit if any check fails.
-            6. Commit on a branch named intel/weekly-${{ steps.week.outputs.label }} with a
+            6. Commit on a branch named intel/sweep-${{ steps.sweep.outputs.label }} with a
                message that lists the captures added and the wiki notes touched, and push
-               it: git push -u origin intel/weekly-${{ steps.week.outputs.label }}
+               it: git push -u origin intel/sweep-${{ steps.sweep.outputs.label }}
                Then write the pull request body to .sweep/pr-body.txt (git-ignored; do not
                commit it), summarising (a) new sources by theme, (b) figures that changed
                and why, (c) sources you could not open. You cannot open the pull request
@@ -136,17 +163,17 @@ jobs:
       - name: Open the pull request and run the gate on it
         env:
           GH_TOKEN: ${{ github.token }}
-          BRANCH: intel/weekly-${{ steps.week.outputs.label }}
-          TITLE: "intel: weekly sweep ${{ steps.week.outputs.label }}"
+          BRANCH: intel/sweep-${{ steps.sweep.outputs.label }}
+          TITLE: "intel: monthly sweep ${{ steps.sweep.outputs.label }}"
         run: |
           if ! git ls-remote --exit-code --heads origin "$BRANCH" >/dev/null; then
-            echo "No sweep branch pushed; nothing new this week."
+            echo "No sweep branch pushed; nothing new since the last one."
             exit 0
           fi
           BODY=.sweep/pr-body.txt
           if [ ! -s "$BODY" ]; then
             mkdir -p .sweep
-            echo "Weekly sweep $BRANCH. The sweep wrote no summary; see the commit message." > "$BODY"
+            echo "Monthly sweep $BRANCH. The sweep wrote no summary; see the commit message." > "$BODY"
           fi
           # the PR body is public too
           python3 scripts/check_public_safe.py --stdin < "$BODY"

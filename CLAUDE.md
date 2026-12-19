@@ -3,8 +3,8 @@
 A **public** intelligence vault on **orbital / space data centres**: orbital compute, launch
 economics, EO edge processing, competitors, programmes, funding. It answers one question for
 a **fictitious entrant** ([[scenario/entrant]]): *where is a defensible position in this
-market, considering every factor and competitor?* The vault is maintained weekly by an
-automated sweep (`.github/workflows/weekly-intel.yml`) and reviewed by a human before merge.
+market, considering every factor and competitor?* The vault is maintained monthly by an
+automated sweep (`.github/workflows/monthly-intel.yml`) and reviewed by a human before merge.
 
 ## Conventions
 
@@ -41,4 +41,4 @@ the token into the repo.
 ## Attribution
 
 No AI-attribution lines in commits or PRs: no `Co-Authored-By` for an AI tool, no session
-links, no "generated with" footers. The weekly sweep is a maintainer, not an author.
+links, no "generated with" footers. The monthly sweep is a maintainer, not an author.

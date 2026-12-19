@@ -3,7 +3,7 @@ name: validate
 on:
   push:
   pull_request:
-  # dispatched by weekly-intel on its branch (GITHUB_TOKEN pushes trigger nothing)
+  # dispatched by monthly-intel on its branch (GITHUB_TOKEN pushes trigger nothing)
   workflow_dispatch:
 
 permissions:
