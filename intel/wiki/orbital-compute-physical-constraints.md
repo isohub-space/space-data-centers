@@ -1,7 +1,7 @@
 ---
 type: concept
 tags: [sdc, intel/wiki, space/orbital-compute, space/thermal, space/radiation, space/debris]
-updated: 2026-10-12
+updated: 2026-12-19
 sources: literature lane + sceptics lane, 2026-10-04 — see [[intel/raw/_index]]
 ---
 # Orbital compute — physical constraints
@@ -137,6 +137,20 @@ servicing logistics at 5.3–9 t/(MW·yr). CMU's Lucia: complexity "amplified by
   EIS was filed 2026-07-08 and an FCC NEPA determination issued 2026-09-30, outcome not yet
   checked
   ([[intel/raw/2026-10-01-wilmerhale-orbital-data-centers-legal-reality]]).
+- *Update 2026-12-19:* the FCC granted SpaceX's 1M-satellite Starmind system in part on 2026-11-25.
+  Debris is the binding condition: satellites **below 600 km** are cleared; four of six altitude
+  bands lie above 600 km and need a final debris plan first; non-re-entry disposal (Earth-disposal or
+  heliocentric orbits) is deferred. NEPA: the Commission's October 2026 order (FCC 26-64) treats
+  licensed space operations as not a major Federal action, so no EIS; the AAS petition was denied
+  ([[intel/raw/2026-11-25-fcc-spacex-starmind-odc-grant]]).
+- Astronomy: a simulated ~1M-satellite ODC population puts a streak in up to **80%** of Rubin/LSST
+  pointings on a given night (yearly mean ~20%), still widespread at 10% deployment — the licence's
+  own 2035 milestone ([[intel/raw/2026-10-22-arxiv-odc-rubin-observatory-impact]]).
+- EU Space Act: Parliament adopted its position 2026-12-16; the Council has none yet (third
+  compromise text; Lithuanian presidency in 2027). Council drafts exclude military/defence objects and
+  lighten SME and research requirements; single authorisation valid EU-wide
+  ([[intel/raw/2026-12-17-euperspectives-eu-space-act-parliament-position]]). Effective date: the
+  later end of ~2028–30 is now more likely.
 
 ## 7 · What this means for the Entrant
 
@@ -147,4 +161,7 @@ servicing logistics at 5.3–9 t/(MW·yr). CMU's Lucia: complexity "amplified by
 - A kW-class EO node at ~500 km, 5-year life, on COTS silicon is **inside the envelope the
   literature supports**; a MW-class or training node is not.
 - Small European operators sit on the right side of the EU Space Act's debris and
-  environmental rules; GW-scale constellations do not.
+  environmental rules; GW-scale constellations do not. The FCC drew the same line at 600 km
+  (2026-11-25): a re-entering node at ~500 km is the easy case on both sides of the Atlantic.
+- *2026-12-19 watch:* if the Council keeps the defence exclusion, a defence-only service may fall
+  outside the Act while a dual-use one does not — check scope once the Council mandate exists.

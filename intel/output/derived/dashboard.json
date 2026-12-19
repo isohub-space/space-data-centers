@@ -1,14 +1,14 @@
 {
- "generated": "2026-12-18T23:41:58+00:00",
+ "generated": "2026-12-19T00:31:19+00:00",
  "counts": {
-  "sources": 121,
+  "sources": 134,
   "by_theme": {
+   "market/europe": 30,
    "space/eo-edge": 29,
+   "space/launch": 28,
    "market/startups": 26,
-   "market/europe": 26,
    "research/paper": 25,
-   "space/launch": 23,
-   "space/optical-isl": 16,
+   "space/optical-isl": 17,
    "space/thermal": 14,
    "market/incumbents": 13,
    "market/sceptics": 13,
@@ -20,8 +20,8 @@
   "by_publisher": {
    "arXiv": 17,
    "TechCrunch": 6,
+   "SatNews": 5,
    "Via Satellite": 5,
-   "SatNews": 3,
    "Payload": 3,
    "IEEE Spectrum": 3,
    "European Spaceflight": 2,
@@ -29,6 +29,7 @@
    "New Space Economy": 2,
    "The Register": 2,
    "Satnews": 2,
+   "Google (The Keyword blog)": 2,
    "Microsoft Azure blog": 1,
    "NTT R&D (technical overview)": 1,
    "Ramon.Space (press release)": 1,
@@ -41,8 +42,7 @@
    "ESA Connectivity & Secure Communications (ARTES project page)": 1,
    "arXiv (v1 2025-03-05; v4 2026-05-20)": 1,
    "Satellogic (company blog)": 1,
-   "Axiom Space (press release) + Axiom ODC product page": 1,
-   "InformationWeek": 1
+   "Axiom Space (press release) + Axiom ODC product page": 1
   },
   "by_month": {
    "2022-04": 1,
@@ -74,7 +74,9 @@
    "2026-07": 2,
    "2026-08": 8,
    "2026-09": 12,
-   "2026-10": 15
+   "2026-10": 18,
+   "2026-11": 5,
+   "2026-12": 5
   }
  },
  "sources": [
@@ -2808,56 +2810,334 @@
    ],
    "captured": "2026-10-12",
    "sweep": "2026-W42"
+  },
+  {
+   "id": "2026-10-15-via-satellite-neutron-delayed-2027",
+   "date": "2026-10-15",
+   "publisher": "Via Satellite (satellitetoday.com)",
+   "title": "Via Satellite — Rocket Lab's Neutron debut now delayed to 2027",
+   "url": "https://www.satellitetoday.com/launch/2026/10/15/rocket-labs-neutron-debut-now-delayed-to-2027/",
+   "tags": [
+    "sdc",
+    "space/launch",
+    "launch/neutron",
+    "player/rocket-lab"
+   ],
+   "primary": "Rocket Lab investor update of 2026-10-14 (not opened); Q3 2026 10-Q fetched but the Neutron passage was not in the readable portion",
+   "primary_checked": false,
+   "relevance": [
+    "With New Glenn also grounded and Neutron in 2027+, the **Falcon 9 rideshare** remains the only"
+   ],
+   "captured": "2026-12-19",
+   "sweep": "2026-W51"
+  },
+  {
+   "id": "2026-10-19-carrier-space-spacex-rideshare-price-2027",
+   "date": "2026-10-19",
+   "publisher": "Carrier Space (launch-brokerage blog) — figures sourced to SpaceX's rideshare booking-tool price API",
+   "title": "Carrier Space — SpaceX rideshare price per kg by year, 2023–2027",
+   "url": "https://carrier-space.com/news/spacex-rideshare-price-per-kg-by-year",
+   "tags": [
+    "sdc",
+    "space/launch",
+    "launch/rideshare",
+    "timeseries"
+   ],
+   "primary": "SpaceX rideshare price configuration, https://api-rideshare.spacex.com/api/v2/price (opened 2026-12-19)",
+   "primary_checked": false,
+   "relevance": [
+    "Small-payload price keeps rising while the heavy-lift narrative promises $200/kg. The Entrant's"
+   ],
+   "captured": "2026-12-19",
+   "sweep": "2026-W51"
+  },
+  {
+   "id": "2026-10-22-arxiv-odc-rubin-observatory-impact",
+   "date": "2026-10-22",
+   "publisher": "arXiv (astro-ph.IM)",
+   "title": "arXiv — The Impact of Orbital Data Centers on the NSF-DOE Vera C. Rubin Observatory",
+   "url": "https://arxiv.org/abs/2610.31772",
+   "tags": [
+    "sdc",
+    "literature/arxiv",
+    "sceptics",
+    "space/environment",
+    "space/orbital-compute"
+   ],
+   "primary": "this preprint (abstract opened; full text not read)",
+   "primary_checked": true,
+   "relevance": [
+    "Astronomy is the organised opposition to GW-class constellations (AAS petition denied by the FCC; SpaceNews"
+   ],
+   "captured": "2026-12-19",
+   "sweep": "2026-W51"
+  },
+  {
+   "id": "2026-11-05-wikipedia-new-glenn-explosion-return-to-flight",
+   "date": "2026-11-05",
+   "publisher": "Wikipedia — \"2026 New Glenn rocket explosion\" (living page)",
+   "title": "Wikipedia — 2026 New Glenn explosion: return to flight slips to January 2027",
+   "url": "https://en.wikipedia.org/wiki/2026_New_Glenn_rocket_explosion",
+   "tags": [
+    "sdc",
+    "space/launch",
+    "launch/new-glenn",
+    "player/blue-origin"
+   ],
+   "primary": "none — page cites Blue Origin statements, Reuters and FT (not opened)",
+   "primary_checked": false,
+   "relevance": [
+    "New Glenn is the vehicle Google has now booked for its first heavy-lift Suncatcher mission"
+   ],
+   "captured": "2026-12-19",
+   "sweep": "2026-W51"
+  },
+  {
+   "id": "2026-11-13-wikipedia-starship-flight-15",
+   "date": "2026-11-13",
+   "publisher": "Wikipedia — \"Starship flight 15\" (living page)",
+   "title": "Wikipedia — Starship Flight 15 (first upper stage caught after orbital flight)",
+   "url": "https://en.wikipedia.org/wiki/Starship_flight_15",
+   "tags": [
+    "sdc",
+    "space/launch",
+    "launch/starship",
+    "timeseries"
+   ],
+   "primary": "none — page cites SpaceX webcast and press; SpaceX flight page not opened",
+   "primary_checked": true,
+   "relevance": [
+    "First upper-stage catch is the reuse milestone the Wright's-law curve needs — but 2026 closes at"
+   ],
+   "captured": "2026-12-19",
+   "sweep": "2026-W51"
+  },
+  {
+   "id": "2026-11-17-satnews-ramon-space-124m-series-b",
+   "date": "2026-11-17",
+   "publisher": "SatNews",
+   "title": "SatNews — Ramon.Space raises $124M Series B to scale orbital computing",
+   "url": "https://satnews.com/2026/11/17/ramon-space-raises-124-million-series-b-to-scale-orbital-computing-infrastructure/",
+   "tags": [
+    "sdc",
+    "market/funding",
+    "player/ramon-space",
+    "hardware/onboard-compute"
+   ],
+   "primary": "company release via Business Wire / PSG site (PSG page returned 403; DCD returned 403) — not opened",
+   "primary_checked": false,
+   "relevance": [
+    "The onboard-compute **hardware** layer just raised a round 11× the Entrant's segment benchmark",
+    "A Micron strategic stake points at memory (radiation-tolerant storage) as a contested layer — the"
+   ],
+   "captured": "2026-12-19",
+   "sweep": "2026-W51"
+  },
+  {
+   "id": "2026-11-19-google-blog-suncatcher-new-glenn-2029",
+   "date": "2026-11-19",
+   "publisher": "Google (The Keyword blog)",
+   "title": "Google — Blue Origin's New Glenn to fly Project Suncatcher's first heavy-lift mission, Q1 2029",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/blue-origin-project-suncatcher-partnership/",
+   "tags": [
+    "sdc",
+    "player/google",
+    "programme/suncatcher",
+    "space/launch",
+    "launch/new-glenn"
+   ],
+   "primary": "this post (company announcement); Via Satellite coverage of the same day also opened",
+   "primary_checked": true,
+   "relevance": [
+    "Google is not waiting for Starship: it has bought a non-SpaceX heavy launch on a vehicle grounded"
+   ],
+   "captured": "2026-12-19",
+   "sweep": "2026-W51"
+  },
+  {
+   "id": "2026-11-25-fcc-spacex-starmind-odc-grant",
+   "date": "2026-11-25",
+   "publisher": "FCC Space Bureau — Order and Authorization DA 26-1273 (text version of the order)",
+   "title": "FCC — SpaceX \"Starmind\" orbital data-centre system granted in part, deferred in part (DA 26-1273)",
+   "url": "https://docs.fcc.gov/public/attachments/DA-26-1273A1.txt",
+   "tags": [
+    "sdc",
+    "regulation/fcc",
+    "player/spacex",
+    "space/orbital-compute",
+    "space/debris"
+   ],
+   "primary": "this order (opened; text version — the PDF was fetched but not machine-readable here)",
+   "primary_checked": true,
+   "relevance": [
+    "The regulatory door for GW-class orbital compute is now open in the US, on a **2033–2040 milestone",
+    "The FCC's NEPA position (FCC 26-64) removes one US environmental hurdle; the European route runs"
+   ],
+   "captured": "2026-12-19",
+   "sweep": "2026-W51"
+  },
+  {
+   "id": "2026-12-01-yahoo-finance-nvidia-kyber-galaxy-spacex",
+   "date": "2026-12-01",
+   "publisher": "Yahoo Finance",
+   "title": "Yahoo Finance — Nvidia debuts \"Kyber Galaxy\", an orbital AI rack designed with SpaceX (GTC DC)",
+   "url": "https://finance.yahoo.com/technology/article/nvidia-debuts-space-based-ai-server-for-orbital-data-centers-at-gtc-dc-event-100000888.html",
+   "tags": [
+    "sdc",
+    "player/nvidia",
+    "player/spacex",
+    "hardware/gpu",
+    "space/orbital-compute"
+   ],
+   "primary": "none opened — Nvidia newsroom item not located; SpaceNews (2026-12-01) and DCD versions paywalled / 403",
+   "primary_checked": false,
+   "relevance": [
+    "The GPU vendor now ships a SpaceX-specific orbital rack: tier A is vertically closing around"
+   ],
+   "captured": "2026-12-19",
+   "sweep": "2026-W51"
+  },
+  {
+   "id": "2026-12-03-satnews-thales-alenia-cisco-european-odc",
+   "date": "2026-12-03",
+   "publisher": "SatNews",
+   "title": "SatNews — Thales Alenia Space and Cisco team on a European orbital data-centre system",
+   "url": "https://satnews.com/2026/12/03/thales-alenia-space-and-cisco-team-on-european-orbital-data-center-system/",
+   "tags": [
+    "sdc",
+    "player/thales-alenia",
+    "market/europe",
+    "space/orbital-compute"
+   ],
+   "primary": "none published — company announcement of 2026-12-02 not located; SpaceNews item of 2026-12-02 paywalled",
+   "primary_checked": false,
+   "relevance": [
+    "Europe's GW-class thesis now has a networking partner and an \"early 2030s\" date, earlier than ASCEND's",
+    "Cisco is also a Starcloud investor (2026-10-04-wikipedia-starcloud) — the networking"
+   ],
+   "captured": "2026-12-19",
+   "sweep": "2026-W51"
+  },
+  {
+   "id": "2026-12-14-arxiv-ntnu-hypso2-onboard-georeferencing",
+   "date": "2026-12-14",
+   "publisher": "arXiv (eess.IV) — NTNU, Department of Electronic Systems, Trondheim",
+   "title": "arXiv — Onboard Georeferencing on a CubeSat: In-Orbit Demonstration Enabling Location-Aware Data Reduction (HYPSO-2)",
+   "url": "https://arxiv.org/abs/2612.22104",
+   "tags": [
+    "sdc",
+    "literature/arxiv",
+    "edge/eo",
+    "market/europe",
+    "market/nordic",
+    "hardware/fpga"
+   ],
+   "primary": "this preprint (abstract and full HTML v1 opened; last ~7% of the HTML not read)",
+   "primary_checked": true,
+   "relevance": [
+    "A **Nordic, measured, in-orbit** data point in the \"deliver the pixels, smarter\" mode: 94–98.5% fewer",
+    "The 4 Mbit/s measured link on a research CubeSat is the bottleneck in its purest form; NTNU is a"
+   ],
+   "captured": "2026-12-19",
+   "sweep": "2026-W51"
+  },
+  {
+   "id": "2026-12-16-orbital-wire-esa-casas-neuralagent",
+   "date": "2026-12-16",
+   "publisher": "Orbital Wire",
+   "title": "Orbital Wire — ESA contracts NeuralAgent to lead CASAS phase one (AI satellite swarms, ScyLight)",
+   "url": "https://orbital-wire.com/satellite-infrastructure/esa-casas-phase-one-space-digital-twin/",
+   "tags": [
+    "sdc",
+    "programme/esa",
+    "market/europe",
+    "space/optical-isl",
+    "edge/onboard-ai"
+   ],
+   "primary": "none opened — ESA ScyLight / CASAS page not located",
+   "primary_checked": true,
+   "relevance": [
+    "ESA is funding **multi-vendor, decentralised compute-and-relay orchestration** — the service layer the",
+    "Reflex Aerospace also builds buses for Orbital (US) — European bus makers are working both GW and"
+   ],
+   "captured": "2026-12-19",
+   "sweep": "2026-W51"
+  },
+  {
+   "id": "2026-12-17-euperspectives-eu-space-act-parliament-position",
+   "date": "2026-12-17",
+   "publisher": "EU Perspectives (euperspectives.eu)",
+   "title": "EU Perspectives — EU Space Act: Parliament is ready for lift-off, Council less so",
+   "url": "https://euperspectives.eu/2026/12/eu-space-act-parliament-is-ready-for-lift-off-council-less-so/",
+   "tags": [
+    "sdc",
+    "regulation/eu-space-act",
+    "market/europe",
+    "space/debris"
+   ],
+   "primary": "European Parliament plenary record of 2026-12-16 (not opened)",
+   "primary_checked": true,
+   "relevance": [
+    "**Defence exclusion cuts both ways:** a defence-only EO-edge service may fall outside the Act; a",
+    "Single-authorisation passporting means the Entrant can pick its member-state regulator — a Nordic"
+   ],
+   "captured": "2026-12-19",
+   "sweep": "2026-W51"
   }
  ],
  "wiki": [
   {
    "id": "eo-edge-compute-value-chain",
    "title": "EO edge compute — the time-to-insight value chain",
-   "updated": "2026-10-12",
+   "updated": "2026-12-19",
    "lede": "The Entrant's hypothesis ([[scenario/entrant]]): the end-to-end Earth-observation chain with processing *inside* it — collection → optical links → in-orbit compute → insight delivery — measured by **time-to-insight**. This note is what the evidence says about that chain: where the bottleneck is, who pays, what works, and the bar an in-orbit service has to beat.",
    "open_items": [
     "EUMETSAT's position on onboard processing (nothing found)",
     "Φ-Sat-1 primary downlink-saving figure (Giuffrida 2022, TGRS — not opened)",
     "Measured orbit-average latency for *any* in-orbit processing service — 2026-10-05:",
-    "Kepler ODC node compute hardware (unverified)"
+    "Kepler ODC node compute hardware (unverified)",
+    "2026-12-19: \"honest range 40–60% when customers want pixels\" is contradicted for AOI-cropped",
+    "2026-12-19: Satellogic Merlin — no commissioning result or measured latency found two months",
+    "2026-12-19: ESA CASAS (SWAN testbed, ≥ 5 × 16U) — tenant / partner route for the Entrant's"
    ]
   },
   {
    "id": "indicators",
    "title": "Indicators — dated observations",
-   "updated": "2026-10-05",
+   "updated": "2026-12-19",
    "lede": "The handful of numbers that move the positioning question, kept as **dated observations** so the dashboard can draw them over time. One row per observation; rows are **appended, never edited** (a corrected value is a new row with a note). The monthly sweep adds a row whenever a new source gives a new value for an indicator.",
    "open_items": [
     "Starship flights and payload per flight — append a row per flight",
     "Rideshare price list for 2027",
     "Next priced round of any orbital-compute startup (valuation, cumulative funding)",
-    "Measured EO insight latency (Satellogic Merlin after commissioning; any onboard service)"
+    "Measured EO insight latency (Satellogic Merlin after commissioning; any onboard service)",
+    "2026-12-19: Starship F15 (2026-11-13) payload mass not published — 26 Starlink V3, no tonnage"
    ]
   },
   {
    "id": "orbital-compute-launch-economics",
    "title": "Orbital compute — launch economics and the cost gap",
-   "updated": "2026-10-12",
+   "updated": "2026-12-19",
    "lede": "**Claim under test:** orbital data centres become cost-competitive with terrestrial ones when launch reaches ~$200/kg. Every optimist case (Google, SpaceX, Starcloud) rests on that number; every sceptic case shows how far away it is. The binding constraint is **launch cadence and tonnage**, not physics — and today's demonstrated reality is two orders of magnitude short.",
    "open_items": [
     "*Joule* publication of the Google paper (cell.com returned 403) — confirm 370,000 t",
     "Starship flights per year and tonnage — the leading indicator for the whole sector",
-    "Transporter price list 2027 (rising or flat?)",
+    "Transporter price list 2027 (rising or flat?) — 2026-12-19: rising, $7,500/kg for 2027",
+    "2026-12-19: heavy alternatives both slipped into 2027 (New Glenn RTF January, Neutron",
     "McKinsey \"case for data centers in space\" (503 on fetch) — $500/kg threshold unverified"
    ]
   },
   {
    "id": "orbital-compute-physical-constraints",
    "title": "Orbital compute — physical constraints",
-   "updated": "2026-10-12",
+   "updated": "2026-12-19",
    "lede": "What limits a compute satellite before money does: **mass per kilowatt**, **heat rejection**, **radiation**, **obsolescence**, and the **environment** it leaves behind. The economics in [[intel/wiki/orbital-compute-launch-economics]] inherit every number here.",
    "open_items": []
   },
   {
    "id": "orbital-data-center-landscape",
    "title": "Orbital data-centre landscape",
-   "updated": "2026-10-12",
+   "updated": "2026-12-19",
    "lede": "Who is building orbital compute, by **workload class** — because the class, not the logo, decides whether a player is in the Entrant's market. Three tiers: (A) GW-scale AI compute bets, (B) kW-class edge / space-native processing (the only tier with revenue), (C) the enabling layers (relay, bus, chips, programmes). Economics in [[intel/wiki/orbital-compute-launch-economics]]; the EO segment in detail in [[intel/wiki/eo-edge-compute-value-chain]].",
    "open_items": [
     "ODC Orbital Data Center GmbH (Neubiberg, HRB 293209) — registry entry only; product?",
@@ -2868,7 +3148,11 @@
     "2026-10-05: corrected Kepler \"33 planned\" → 33 launched in total; a Kepler release of",
     "2026-10-12: FCC NEPA determination of 2026-09-30 on ODC filings and the Space Modernization",
     "2026-10-12: GAO-26-109012 \"Data Centers in Space\" (2026-04-28) — primary not yet captured",
-    "2026-10-12: Chinese programmes (Three-Body, Space.IDC) — primary sources (ITHome, Zhejiang Lab)"
+    "2026-10-12: Chinese programmes (Three-Body, Space.IDC) — primary sources (ITHome, Zhejiang Lab)",
+    "2026-12-19: Sophia Space reported its operating system deployed on Kepler satellites",
+    "2026-12-19: SpaceNews \"European companies seek supporting roles on orbital data center",
+    "2026-12-19: Cowboy Space launch vehicle details (SpaceNews 2026-10-27) — not opened;",
+    "2026-12-19: Kyber Galaxy — no kW, GPU count or mass published; tier A is now SpaceX + Nvidia"
    ]
   }
  ],
@@ -2890,6 +3174,18 @@
    "item": "Kepler ODC node compute hardware (unverified)"
   },
   {
+   "note": "eo-edge-compute-value-chain",
+   "item": "2026-12-19: \"honest range 40–60% when customers want pixels\" is contradicted for AOI-cropped"
+  },
+  {
+   "note": "eo-edge-compute-value-chain",
+   "item": "2026-12-19: Satellogic Merlin — no commissioning result or measured latency found two months"
+  },
+  {
+   "note": "eo-edge-compute-value-chain",
+   "item": "2026-12-19: ESA CASAS (SWAN testbed, ≥ 5 × 16U) — tenant / partner route for the Entrant's"
+  },
+  {
    "note": "indicators",
    "item": "Starship flights and payload per flight — append a row per flight"
   },
@@ -2906,6 +3202,10 @@
    "item": "Measured EO insight latency (Satellogic Merlin after commissioning; any onboard service)"
   },
   {
+   "note": "indicators",
+   "item": "2026-12-19: Starship F15 (2026-11-13) payload mass not published — 26 Starlink V3, no tonnage"
+  },
+  {
    "note": "orbital-compute-launch-economics",
    "item": "*Joule* publication of the Google paper (cell.com returned 403) — confirm 370,000 t"
   },
@@ -2915,7 +3215,11 @@
   },
   {
    "note": "orbital-compute-launch-economics",
-   "item": "Transporter price list 2027 (rising or flat?)"
+   "item": "Transporter price list 2027 (rising or flat?) — 2026-12-19: rising, $7,500/kg for 2027"
+  },
+  {
+   "note": "orbital-compute-launch-economics",
+   "item": "2026-12-19: heavy alternatives both slipped into 2027 (New Glenn RTF January, Neutron"
   },
   {
    "note": "orbital-compute-launch-economics",
@@ -2956,6 +3260,22 @@
   {
    "note": "orbital-data-center-landscape",
    "item": "2026-10-12: Chinese programmes (Three-Body, Space.IDC) — primary sources (ITHome, Zhejiang Lab)"
+  },
+  {
+   "note": "orbital-data-center-landscape",
+   "item": "2026-12-19: Sophia Space reported its operating system deployed on Kepler satellites"
+  },
+  {
+   "note": "orbital-data-center-landscape",
+   "item": "2026-12-19: SpaceNews \"European companies seek supporting roles on orbital data center"
+  },
+  {
+   "note": "orbital-data-center-landscape",
+   "item": "2026-12-19: Cowboy Space launch vehicle details (SpaceNews 2026-10-27) — not opened;"
+  },
+  {
+   "note": "orbital-data-center-landscape",
+   "item": "2026-12-19: Kyber Galaxy — no kW, GPU count or mass published; tier A is now SpaceX + Nvidia"
   }
  ],
  "tables": [
@@ -3072,6 +3392,12 @@
      "Reduction": "> 60%",
      "Source": "2026-10-01-techcrunch-satlyt-8m-seed",
      "Caveat": "the one commercial KPI published"
+    },
+    {
+     "Mode": "Crop to a georeferenced AOI (HYPSO-2, in orbit, Nov 2026)",
+     "Reduction": "94.2–98.5% (81.1 → 1.21 MB best case)",
+     "Source": "2026-12-14-arxiv-ntnu-hypso2-onboard-georeferencing",
+     "Caveat": "pixels still delivered, but only for an AOI of 1–8% of the frame; 28.4 s onboard pipeline on a Zynq-7030; 4 Mbit/s measured X-band"
     }
    ]
   },
@@ -3120,6 +3446,12 @@
      "Flying?": "demo",
      "Edge": "ESA Space Cloud study",
      "Weakness vs the Entrant": "architecture, not EO service"
+    },
+    {
+     "": "NeuralAgent-led CASAS consortium (DE; Reflex, Argotec, TESAT, Miratlas)",
+     "Flying?": "no — ESA phase-one study (2026-12-16)",
+     "Edge": "decentralised compute-sharing and AI-task orchestration across multi-vendor satellites, ScyLight-funded; Kepler, Airbus, OHB observe",
+     "Weakness vs the Entrant": "study only, value undisclosed; comms-routing first, not EO products — 2026-12-16-orbital-wire-esa-casas-neuralagent"
     }
    ]
   },
@@ -3315,6 +3647,24 @@
      "Kind": "reported",
      "Note": "Satellogic Merlin onboard-AI alert, design target before commissioning (untasked detection)",
      "Source": "2026-10-02-globenewswire-satellogic-merlin-first-launch"
+    },
+    {
+     "Indicator": "rideshare-price-sso",
+     "Unit": "USD/kg",
+     "Date": "2027",
+     "Value": "7500",
+     "Kind": "primary",
+     "Note": "SpaceX booking-tool price API (750,000 read as cents); 50 kg minimum = $375k",
+     "Source": "2026-10-19-carrier-space-spacex-rideshare-price-2027"
+    },
+    {
+     "Indicator": "starship-flights-per-year",
+     "Unit": "flights",
+     "Date": "2026",
+     "Value": "4",
+     "Kind": "derived",
+     "Note": "F12–F15, as of 2026-11-13; no F16 found by 2026-12-19",
+     "Source": "2026-11-13-wikipedia-starship-flight-15"
     }
    ]
   },
@@ -3357,7 +3707,7 @@
     {
      "": "Starship flights/yr",
      "Assumed by the $200/kg case": "180",
-     "Demonstrated (2026-10-04)": "5 (2025), 3 YTD 2026 → ~4/yr",
+     "Demonstrated (2026-10-04)": "5 (2025), 4 (2026: F12–F15, last 2026-11-13) → ~4/yr",
      "Gap": "36–45×"
     },
     {
@@ -3622,8 +3972,8 @@
      "Player": "SpaceX / xAI",
      "Plan": "AI1 sat 150 kW peak, 70 m span, 600–800 km; FCC: 1M sats, 100 kW/t, 1 Mt/yr",
      "Funding / scale": "merger Feb 2026; IPO raised $86B (Jun 2026), stock −50% by Jul",
-     "First hardware": "prototypes early 2027; \"1 GW/yr end-2027\"",
-     "Source": "2026-02-02-via-satellite-spacex-xai-fcc-million-satellites, 2026-04-22-tnw-spacex-ipo-orbital-dc-risk-disclosure"
+     "First hardware": "prototypes early 2027; \"1 GW/yr end-2027\"; FCC licence \"Starmind\" granted in part 2026-11-25 — 1M sats, 500–1,002 km, above-600 km deployment deferred pending debris plan, milestones 1 sat by 2033 → all by 2040; Nvidia \"Kyber Galaxy\" orbital rack co-designed, launches from 2027",
+     "Source": "2026-02-02-via-satellite-spacex-xai-fcc-million-satellites, 2026-04-22-tnw-spacex-ipo-orbital-dc-risk-disclosure, 2026-11-25-fcc-spacex-starmind-odc-grant, 2026-12-01-yahoo-finance-nvidia-kyber-galaxy-spacex"
     },
     {
      "Player": "Starcloud (ex-Lumen Orbit)",
@@ -3650,8 +4000,8 @@
      "Player": "Google Suncatcher",
      "Plan": "81-sat formation, TPUs, dawn-dusk SSO; R&D \"moonshot\"",
      "Funding / scale": "corporate; Planet builds",
-     "First hardware": "MVP flown 2026-10-01 (4 Trillium TPUs, ~1 kW, 15-min bursts); 2-sat laser demo 2027",
-     "Source": "2026-10-01-google-blog-suncatcher-prototype-in-orbit, 2025-11-04-planet-build-operate-suncatcher-platform"
+     "First hardware": "MVP flown 2026-10-01 (4 Trillium TPUs, ~1 kW, 15-min bursts); 2-sat laser demo 2027; rack-capacity satellites on New Glenn, Q1 2029 (count undisclosed)",
+     "Source": "2026-10-01-google-blog-suncatcher-prototype-in-orbit, 2025-11-04-planet-build-operate-suncatcher-platform, 2026-11-19-google-blog-suncatcher-new-glenn-2029"
     },
     {
      "Player": "Orbital (LA) + Reflex Aerospace (Munich)",
@@ -3671,8 +4021,8 @@
      "Player": "Thales Alenia ASCEND (EU, Horizon Europe)",
      "Plan": "10 MW modules, 35,000 m² PV each; 1 GW before 2050; needs 10× cleaner launcher, in-orbit robotic assembly",
      "Funding / scale": "undisclosed study budget",
-     "First hardware": "PoC architecture 2031",
-     "Source": "2024-06-27-thales-alenia-ascend-feasibility-results"
+     "First hardware": "PoC architecture 2031; Thales Alenia + Cisco European ODC system announced 2026-12-02, \"full operation early 2030s\", no capacity or budget (link to ASCEND not stated)",
+     "Source": "2024-06-27-thales-alenia-ascend-feasibility-results, 2026-12-03-satnews-thales-alenia-cisco-european-odc"
     }
    ]
   },
@@ -3794,6 +4144,12 @@
      "Angle": "≥ 100/250 TOPS DPUs"
     },
     {
+     "Programme": "ScyLight \"CASAS\" phase 1 (NeuralAgent, DE)",
+     "Money": "undisclosed",
+     "Dates": "contract 2026-12-16",
+     "Angle": "AI satellite swarms sharing compute and routing without central control; SWAN testbed ≥ 5 × 16U — 2026-12-16-orbital-wire-esa-casas-neuralagent"
+    },
+    {
      "Programme": "HydRON",
      "Money": "E1 $39M, E3 €18.6M",
      "Dates": "2024–26 awards",
@@ -3837,7 +4193,7 @@
     },
     {
      "Stage": "Series B/C",
-     "Examples": "Cowboy $275M (@ $2B) · Starcloud $250M ext (@ $2.3B) · Muon $250M (@ $1.5B) · D-Orbit €150M · Open Cosmos €300M"
+     "Examples": "Cowboy $275M (@ $2B) · Starcloud $250M ext (@ $2.3B) · Muon $250M (@ $1.5B) · D-Orbit €150M · Open Cosmos €300M · Ramon.Space $124M (hardware, Nov 2026, valuation undisclosed)"
     },
     {
      "Stage": "Sector",
@@ -3895,9 +4251,21 @@
    "first_captured": "2026-10-12",
    "last_captured": "2026-10-12",
    "cumulative": 121
+  },
+  {
+   "week": "2026-W51",
+   "added": 13,
+   "by_theme": {
+    "market/europe": 4,
+    "space/launch": 5,
+    "space/optical-isl": 1
+   },
+   "first_captured": "2026-12-19",
+   "last_captured": "2026-12-19",
+   "cumulative": 134
   }
  ],
- "latest_sweep": "2026-W42",
+ "latest_sweep": "2026-W51",
  "indicators": [
   {
    "id": "eo-insight-latency-published",
@@ -4000,6 +4368,14 @@
      "kind": "reported",
      "note": "$350k per 50 kg from Transporter-16",
      "source": "2026-02-27-newspaceeconomy-rideshare-pricing-2026"
+    },
+    {
+     "date": "2027",
+     "x": 2027.5,
+     "value": 7500.0,
+     "kind": "primary",
+     "note": "SpaceX booking-tool price API (750,000 read as cents); 50 kg minimum = $375k",
+     "source": "2026-10-19-carrier-space-spacex-rideshare-price-2027"
     }
    ]
   },
@@ -4022,6 +4398,14 @@
      "kind": "derived",
      "note": "year to date as of 2026-09-28",
      "source": "2026-09-28-wikipedia-starship-launch-list-cadence"
+    },
+    {
+     "date": "2026",
+     "x": 2026.5,
+     "value": 4.0,
+     "kind": "derived",
+     "note": "F12–F15, as of 2026-11-13; no F16 found by 2026-12-19",
+     "source": "2026-11-13-wikipedia-starship-flight-15"
     }
    ]
   },

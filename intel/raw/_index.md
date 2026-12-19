@@ -4,7 +4,7 @@ tags: [sdc, intel/raw]
 ---
 # intel/raw/ — captures
 
-121 sources, one note per source, captured 2026-10-04 (market search) unless dated otherwise; 4 added by the 2026-W41 sweep (captured 2026-10-05) and 4 by the 2026-W42 sweep (captured 2026-10-12). Grouped by primary theme; a note appears once. Raw is *capture*, not reference — cite the wiki.
+134 sources, one note per source, captured 2026-10-04 (market search) unless dated otherwise; 4 added by the 2026-W41 sweep (captured 2026-10-05), 4 by the 2026-W42 sweep (captured 2026-10-12) and 13 by the 2026-W51 sweep (captured 2026-12-19). Grouped by primary theme; a note appears once. Raw is *capture*, not reference — cite the wiki.
 
 ## Startups & funding
 
@@ -34,6 +34,7 @@ tags: [sdc, intel/raw]
 - [[intel/raw/2026-10-01-businesswire-cowboy-reason-1-power-beaming|2026-10-01]] · Business Wire (Cowboy Space press release) — Cowboy Space — Reason-1 launched on Transporter-18 to demonstrate laser power beaming (optics/thermal for its orbital DCs)
 - [[intel/raw/2026-10-01-payload-transporter-18-odc-building-blocks|2026-10-01]] · Payload — Payload — Transporter-18 tests the building blocks of orbital data centers
 - [[intel/raw/2026-10-01-techcrunch-satlyt-8m-seed|2026-10-01]] · TechCrunch — TechCrunch — Satlyt raises $8M seed to run AI on satellites ("Android of orbital computing")
+- [[intel/raw/2026-11-17-satnews-ramon-space-124m-series-b|2026-11-17]] · SatNews — SatNews — Ramon.Space raises $124M Series B (PSG lead, Micron strategic) to scale orbital computing hardware
 
 ## Incumbents & big players
 
@@ -51,6 +52,10 @@ tags: [sdc, intel/raw]
 - [[intel/raw/2026-10-02-theregister-google-suncatcher-joule-paper|2026-10-02]] · The Register — The Register — Google launches first datacenter satellite; Joule paper: 370,000 t ≈ 1,800 Starship launches
 - [[intel/raw/2026-10-01-mediasat-china-space-idc-computing-constellation|2026-10-01]] · Mediasat (relaying ITHome / China in Space) — Mediasat — China's Space.IDC: 1,080+ laser-linked computing satellites, first in orbit Q4 2027
 - [[intel/raw/2026-10-06-axiomspace-arc-orbital-compute-pqc-update|2026-10-06]] · Axiom Space (press release) — Axiom Space — ARC 1 and ARC 2 operating on Kepler's relay network; node-to-node link confirmed; PQC ground demo
+- [[intel/raw/2026-11-19-google-blog-suncatcher-new-glenn-2029|2026-11-19]] · Google (The Keyword blog) — Google — Project Suncatcher's first heavy-lift launch on New Glenn, Q1 2029, rack-capacity satellites
+- [[intel/raw/2026-11-25-fcc-spacex-starmind-odc-grant|2026-11-25]] · FCC Space Bureau (Order DA 26-1273) — FCC — SpaceX "Starmind" 1M-satellite orbital data-centre system granted in part, deferred in part (above-600 km debris plan, 2033–2040 milestones)
+- [[intel/raw/2026-12-01-yahoo-finance-nvidia-kyber-galaxy-spacex|2026-12-01]] · Yahoo Finance — Yahoo Finance — Nvidia "Kyber Galaxy" orbital AI rack designed with SpaceX, launches from 2027
+- [[intel/raw/2026-12-03-satnews-thales-alenia-cisco-european-odc|2026-12-03]] · SatNews — SatNews — Thales Alenia Space and Cisco team on a European orbital data-centre system (early 2030s)
 
 ## Launch economics
 
@@ -66,6 +71,10 @@ tags: [sdc, intel/raw]
 - [[intel/raw/2026-09-29-gizmodo-starship-orbital-hard-part|2026-09-29]] · Gizmodo — Gizmodo — "Starship Has Finally Gone Orbital. Now Comes the Hard Part"
 - [[intel/raw/2026-10-01-techcrunch-google-suncatcher-1800-starship-launches|2026-10-01]] · TechCrunch — TechCrunch — Google thinks Starship has to launch 1,800 times before space data centres get off the ground
 - [[intel/raw/2026-10-04-wikipedia-new-glenn-neutron-status|2026-10-04]] · Wikipedia — "New Glenn" and "Rocket Lab Neutron" (living pages) — Wikipedia — New Glenn and Neutron status (Starship alternatives), Oct 2026
+- [[intel/raw/2026-10-15-via-satellite-neutron-delayed-2027|2026-10-15]] · Via Satellite — Via Satellite — Rocket Lab's Neutron debut now delayed to 2027 (tank-dome voids)
+- [[intel/raw/2026-10-19-carrier-space-spacex-rideshare-price-2027|2026-10-19]] · Carrier Space (blog; primary = SpaceX price API) — SpaceX rideshare price per kg 2023–2027: $7,500/kg for 2027
+- [[intel/raw/2026-11-05-wikipedia-new-glenn-explosion-return-to-flight|2026-11-05]] · Wikipedia — "2026 New Glenn rocket explosion" (living page) — New Glenn return to flight slips to January 2027
+- [[intel/raw/2026-11-13-wikipedia-starship-flight-15|2026-11-13]] · Wikipedia — "Starship flight 15" (living page) — first Starship upper stage caught after orbital flight; 4th flight of 2026
 
 ## Sceptics & critiques
 
@@ -75,6 +84,7 @@ tags: [sdc, intel/raw]
 - [[intel/raw/2026-05-10-ieee-spectrum-orbital-inc-inference|2026-05-10]] · IEEE Spectrum — IEEE Spectrum — "Orbital Inference Data Center Bets On Space GPUs" (Orbital Inc.)
 - [[intel/raw/2026-05-11-abi-research-data-centers-in-space-qa|2026-05-11]] · ABI Research (blog) — ABI Research — "Data Centers in Space: Analyst Q&A on Commercial Feasibility and Market Reality"
 - [[intel/raw/2026-06-11-ieee-spectrum-thermodynamics-orbital-data-centers|2026-06-11]] · IEEE Spectrum — IEEE Spectrum — "Why Thermodynamics Rules Future Orbital Data Centers"
+- [[intel/raw/2026-10-22-arxiv-odc-rubin-observatory-impact|2026-10-22]] · arXiv — The Impact of Orbital Data Centers on the NSF-DOE Vera C. Rubin Observatory
 
 ## Market sizing
 
@@ -89,6 +99,7 @@ tags: [sdc, intel/raw]
 - [[intel/raw/2026-04-17-via-satellite-esa-hydron-element-3-kepler|2026-04-17]] · Via Satellite — ESA taps Kepler to lead HydRON Element 3 (€18.6 M) — "Fibre in the Sky" moves to a third element
 - [[intel/raw/2026-06-16-innovationnewsnetwork-incubed-7-26m-call|2026-06-16]] · Innovation News Network — UKSA + ESA launch €7.26 M InCubed call (16 Jun – 21 Aug 2026): €0.3–4 M per project, up to 80% co-funding for SMEs
 - [[intel/raw/2026-09-29-esa-indico-eocognitivelab-info-day|2026-09-29]] · ESA Indico (ESRIN event page) — ESA EOCognitiveLab Info Day (29 Sep 2026, ESRIN): Φsat series + 3CS4EO become a two-satellite cooperative mission
+- [[intel/raw/2026-12-16-orbital-wire-esa-casas-neuralagent|2026-12-16]] · Orbital Wire — ESA contracts NeuralAgent to lead CASAS phase one (ScyLight): AI satellite swarms sharing compute, SWAN testbed
 
 ## European vendors & programmes
 
@@ -109,6 +120,7 @@ tags: [sdc, intel/raw]
 - [[intel/raw/2026-09-10-resiliencemedia-orbital-reflex-ai-data-centres|2026-09-10]] · Resilience Media — Orbital (US) inks deal with Germany's Reflex Aerospace to build AI data centres in space
 - [[intel/raw/2026-09-14-europeanspaceflight-open-cosmos-300m|2026-09-14]] · European Spaceflight — Open Cosmos raises €300 M — the Φsat-2 / CogniSAT-6 builder becomes Europe's best-funded small-sat operator
 - [[intel/raw/2026-10-06-satnews-open-cosmos-itu-extension|2026-10-06]] · Satnews — Open Cosmos seeks one-year ITU extension: 50% milestone missed on 576-sat filings; > 50 satellites built and waiting for launch
+- [[intel/raw/2026-12-17-euperspectives-eu-space-act-parliament-position|2026-12-17]] · EU Perspectives — EU Space Act: Parliament adopts its position (2026-12-16); Council still without one
 
 ## EO edge processing & value chain
 
@@ -130,6 +142,7 @@ tags: [sdc, intel/raw]
 - [[intel/raw/2026-09-29-arxiv-cnes-raw-imagery-onboard-ai|2026-09-29]] · arXiv (OBPDC 2026) — Raw Imagery Impacting Your AI: Should You Care?
 - [[intel/raw/2026-10-02-globenewswire-satellogic-merlin-first-launch|2026-10-02]] · GlobeNewswire (Satellogic press release) — Satellogic — first Merlin launched: onboard-AI alerts within 30 min, ISL cueing of 50 cm follow-up
 - [[intel/raw/2026-10-08-arxiv-phisat2-marine-anomaly-detection|2026-10-08]] · arXiv — Onboard Marine Anomaly Detection on Φsat-2: From Simulation-Based Development to In-Orbit Demonstration
+- [[intel/raw/2026-12-14-arxiv-ntnu-hypso2-onboard-georeferencing|2026-12-14]] · arXiv (NTNU) — Onboard Georeferencing on a CubeSat: In-Orbit Demonstration Enabling Location-Aware Data Reduction (HYPSO-2)
 
 ## Optical ISL & relay
 

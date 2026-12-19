@@ -1,7 +1,7 @@
 ---
 type: concept
 tags: [sdc, intel/wiki, indicators, timeseries]
-updated: 2026-10-05
+updated: 2026-12-19
 ---
 # Indicators — dated observations
 
@@ -46,9 +46,14 @@ target.
 | odc-sector-funding-cumulative | USD bn | 2026-04 | 3 | reported | lower bound (">$3B"), ABI | [[intel/raw/2026-05-11-abi-research-data-centers-in-space-qa]] |
 | eo-insight-latency-published | min | 2026-01 | 13 | reported | Vantor WorldView Legion, tasking → portal, ground-processed, measured once | [[intel/raw/2026-04-07-spacenews-eo-operators-images-within-minutes]] |
 | eo-insight-latency-published | min | 2026-10-01 | 30 | reported | Satellogic Merlin onboard-AI alert, design target before commissioning (untasked detection) | [[intel/raw/2026-10-02-globenewswire-satellogic-merlin-first-launch]] |
+| rideshare-price-sso | USD/kg | 2027 | 7500 | primary | SpaceX booking-tool price API (750,000 read as cents); 50 kg minimum = $375k | [[intel/raw/2026-10-19-carrier-space-spacex-rideshare-price-2027]] |
+| starship-flights-per-year | flights | 2026 | 4 | derived | F12–F15, as of 2026-11-13; no F16 found by 2026-12-19 | [[intel/raw/2026-11-13-wikipedia-starship-flight-15]] |
 
 ## Watch list
 - [ ] Starship flights and payload per flight — append a row per flight
 - [ ] Rideshare price list for 2027
 - [ ] Next priced round of any orbital-compute startup (valuation, cumulative funding)
 - [ ] Measured EO insight latency (Satellogic Merlin after commissioning; any onboard service)
+- [ ] 2026-12-19: Starship F15 (2026-11-13) payload mass not published — 26 Starlink V3, no tonnage
+  row added; 2027 rideshare price now on record ($7,500/kg); Ramon.Space $124M round (2026-11-17)
+  has no disclosed valuation, so no valuation row

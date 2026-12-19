@@ -1,7 +1,7 @@
 ---
 type: concept
 tags: [sdc, intel/wiki, space/orbital-compute, space/launch, economics/cost-model, market/sizing]
-updated: 2026-10-12
+updated: 2026-12-19
 sources: 113 raw captures, 2026-10-04 market search — see [[intel/raw/_index]]
 ---
 # Orbital compute — launch economics and the cost gap
@@ -49,7 +49,7 @@ version but cites **100×** component reuse
 
 | | Assumed by the $200/kg case | Demonstrated (2026-10-04) | Gap |
 |---|---|---|---|
-| Starship flights/yr | 180 | 5 (2025), 3 YTD 2026 → ~4/yr | **36–45×** |
+| Starship flights/yr | 180 | 5 (2025), 4 (2026: F12–F15, last 2026-11-13) → ~4/yr | **36–45×** |
 | Payload per flight | 200 t | ~44 t (F14, 2026-09-28, first orbital deployment) | **4.5×** |
 | Tonnage/yr | ~37,000 t | ~115 t (2026 YTD) | **~320×** |
 | Success rate | — | 5 of 8 flights nominal 2025–26 (62%) | — |
@@ -60,11 +60,18 @@ Block-3 flights; Musk: "2–3 years from hourly flights"). SpaceX's FCC plan for
 satellites assumes **1 Mt/yr** → derived ≈ 5,000 Starship flights/yr
 ([[intel/raw/2026-02-02-via-satellite-spacex-xai-fcc-million-satellites]]). Alternatives:
 New Glenn pad out > 1 yr after the May 2026 static-fire explosion; Neutron NET Q4 2026 at
-~$3,850/kg ([[intel/raw/2026-10-04-wikipedia-new-glenn-neutron-status]]).
+~$3,850/kg ([[intel/raw/2026-10-04-wikipedia-new-glenn-neutron-status]]). *Update 2026-12-19:*
+New Glenn return to flight slipped to January 2027
+([[intel/raw/2026-11-05-wikipedia-new-glenn-explosion-return-to-flight]]); Neutron's debut moved to
+2027 with no date until Q1 2027 ([[intel/raw/2026-10-15-via-satellite-neutron-delayed-2027]]).
+Flight 15 (2026-11-13) was the first Starship upper stage caught after an orbital flight; its
+booster was lost at sea ([[intel/raw/2026-11-13-wikipedia-starship-flight-15]]).
 
 **Small-payload prices are rising, not falling:** Transporter SSO rideshare $5,000/kg (2019)
 → **$7,000/kg (2026)**, +40% in 7 years
-([[intel/raw/2026-02-27-newspaceeconomy-rideshare-pricing-2026]]). A kW-class operator buys
+([[intel/raw/2026-02-27-newspaceeconomy-rideshare-pricing-2026]]) → **$7,500/kg (2027)**, primary
+from SpaceX's booking-tool price API, +50% in 8 years (7,500 ÷ 5,000, derived)
+([[intel/raw/2026-10-19-carrier-space-spacex-rideshare-price-2027]]). A kW-class operator buys
 at this price, not at Google's curve. Access is also scarce: Open Cosmos has > 50 satellites
 built and stored awaiting launch slots, and missed an ITU deployment milestone as a result
 ([[intel/raw/2026-10-06-satnews-open-cosmos-itu-extension]]).
@@ -148,8 +155,8 @@ definition.
   against $570–3,000 on the ground. A kW-class EO node is valued on **insight latency and
   bytes not downlinked** ([[intel/wiki/eo-edge-compute-value-chain]]), where the price
   anchor is $420k/kW·yr (Atomic-6), not colocation.
-- **Plan at $7,000/kg, not $200/kg.** The $200/kg curve needs 200 t × 180/yr; demonstrated
-  is 44 t × 4/yr. Any plan that only closes at Google's curve is a 2035 plan.
+- **Plan at $7,500/kg (2027 list), not $200/kg.** The $200/kg curve needs 200 t × 180/yr;
+  demonstrated is 44 t × 4/yr. Any plan that only closes at Google's curve is a 2035 plan.
 - **The GW fight is not the Entrant's.** Every analyst (BCG, ABI, ITIF, JLL, MS, Turyshev)
   converges on ≤100 kW EO/space-native processing for defence/sovereign buyers, 2026–29, as
   the only near-term case.
@@ -159,5 +166,9 @@ definition.
   — 2026-10-05: The Register reports 370,000 t / ~1,800 launches from the Joule version but
   100× reuse vs the preprint's 10×; cell.com still 403, so the figure stays *reported*
 - [ ] Starship flights per year and tonnage — the leading indicator for the whole sector
-- [ ] Transporter price list 2027 (rising or flat?)
+- [ ] Transporter price list 2027 (rising or flat?) — 2026-12-19: rising, $7,500/kg for 2027
+  (SpaceX price API); a reported shift to wholesale sales via brokers (2026-11-24) not opened (403)
+- [ ] 2026-12-19: heavy alternatives both slipped into 2027 (New Glenn RTF January, Neutron
+  undated); Google booked New Glenn for Q1 2029 regardless
+  ([[intel/raw/2026-11-19-google-blog-suncatcher-new-glenn-2029]])
 - [ ] McKinsey "case for data centers in space" (503 on fetch) — $500/kg threshold unverified

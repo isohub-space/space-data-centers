@@ -1,7 +1,7 @@
 ---
 type: concept
 tags: [sdc, intel/wiki, space/eo-edge, space/optical-isl, market/europe, market/defence]
-updated: 2026-10-12
+updated: 2026-12-19
 sources: Europe + literature lanes, 2026-10-04 — see [[intel/raw/_index]]
 ---
 # EO edge compute — the time-to-insight value chain
@@ -73,10 +73,13 @@ The quoted "downlink reduction" spans 21% to 10⁵× because sources measure dif
 | **Deliver the pixels, smarter** (clear-weighted learned codec) | **39–48% fewer bytes** at equal clear-region quality; deadline-full delivery 38 → 83.5% | [[intel/raw/2026-08-02-arxiv-clear-weighted-bit-allocation]] | 19.9 ms / 103 mJ per 256² crop on Orin Nano |
 | **Task-agnostic feature compression** (FOOL) | ~100× effective downlink at 15 W | [[intel/raw/2025-05-01-arxiv-fool-downlink-bottleneck-satellite-computing]] | downstream tasks must accept features |
 | Satlyt, Gemma onboard (commercial, measured) | > 60% | [[intel/raw/2026-10-01-techcrunch-satlyt-8m-seed]] | the one commercial KPI published |
+| **Crop to a georeferenced AOI** (HYPSO-2, in orbit, Nov 2026) | **94.2–98.5%** (81.1 → 1.21 MB best case) | [[intel/raw/2026-12-14-arxiv-ntnu-hypso2-onboard-georeferencing]] | pixels still delivered, but only for an AOI of 1–8% of the frame; 28.4 s onboard pipeline on a Zynq-7030; 4 Mbit/s measured X-band |
 
 **Don't quote a "send a decision" ratio as an image-downlink saving.** The honest range when
 customers still want pixels is 40–60%; the heritage "AI cloud filter" story destroys
-sellable data.
+sellable data. *Qualified 2026-12-19:* when the customer wants pixels **of a known small area**
+(a port, a river mouth, an island), onboard georeferencing + crop delivered 94–98.5% fewer bytes in
+orbit on a Nordic CubeSat — the 40–60% range holds for full-scene customers, not AOI customers.
 
 ## 5 · What binds on the hardware — thermal, then integrity, then radiation
 
@@ -110,7 +113,9 @@ sellable data.
   layer**: orchestration, relay integration, model updates, multi-tenancy.
 - The one price in the market is **$420k/kW·yr** (Atomic-6, 100 kW rack) — see
   [[intel/wiki/orbital-compute-launch-economics#4 · The one price that exists]].
-- Launch at **$7,000/kg** rideshare: a 50 kg node = $350k; a 150 kg node ≈ $1M.
+- Launch at **$7,500/kg** rideshare (2027 list, SpaceX price API —
+  [[intel/raw/2026-10-19-carrier-space-spacex-rideshare-price-2027]]; $7,000 in 2026): a 50 kg node =
+  $375k; a 150 kg node ≈ $1.1M (150 × 7,500, derived).
 - Turyshev names "C1 space-native processing that reduces space-to-ground data" as *the*
   credible early regime; the inference traffic of a 2 MW cluster is only ~0.02 Tb/s (≈ 10
   bit/s per W) — outputs are tiny, inputs are not.
@@ -125,6 +130,7 @@ sellable data.
 | **Axiom + Kepler** | yes, operational | relay-integrated, SDA optical, Red Hat; node-to-node link and post-quantum crypto pitch (Oct 2026, [[intel/raw/2026-10-06-axiomspace-arc-orbital-compute-pqc-update]]) | general PED and secure sovereign processing, not EO-specific; no workload metrics published |
 | **Planetek AI-eXpress** (IT) | yes, 3 sats | multi-tenant, InCubed-funded, Eni/IBM tenants | FPGA-class compute |
 | **Edge Aerospace** (LU) | demo | ESA Space Cloud study | architecture, not EO service |
+| **NeuralAgent-led CASAS consortium** (DE; Reflex, Argotec, TESAT, Miratlas) | no — ESA phase-one study (2026-12-16) | decentralised compute-sharing and AI-task orchestration across multi-vendor satellites, ScyLight-funded; Kepler, Airbus, OHB observe | study only, value undisclosed; comms-routing first, not EO products — [[intel/raw/2026-12-16-orbital-wire-esa-casas-neuralagent]] |
 
 ## 8 · What this means for the Entrant
 
@@ -147,3 +153,9 @@ sellable data.
   Satellogic Merlin publishes a 30-min alert *target*; check for a measured figure after
   commissioning (mid-Oct 2026 onward)
 - [ ] Kepler ODC node compute hardware (unverified)
+- [ ] 2026-12-19: "honest range 40–60% when customers want pixels" is contradicted for AOI-cropped
+  delivery (HYPSO-2: 94–98.5% in orbit) — keep both, scoped by customer type
+- [ ] 2026-12-19: Satellogic Merlin — no commissioning result or measured latency found two months
+  after the mid-October commissioning start
+- [ ] 2026-12-19: ESA CASAS (SWAN testbed, ≥ 5 × 16U) — tenant / partner route for the Entrant's
+  service layer; contract value and phase-two timing unknown
