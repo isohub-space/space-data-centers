@@ -1,7 +1,7 @@
 ---
 type: concept
 tags: [sdc, intel/wiki, space/orbital-compute, market/competitors, market/funding, market/europe]
-updated: 2026-10-12
+updated: 2026-12-19
 sources: startup, incumbent and Europe lanes, 2026-10-04 — see [[intel/raw/_index]]
 ---
 # Orbital data-centre landscape
@@ -17,14 +17,14 @@ layers (relay, bus, chips, programmes). Economics in
 
 | Player | Plan | Funding / scale | First hardware | Source |
 |---|---|---|---|---|
-| **SpaceX / xAI** | AI1 sat 150 kW peak, 70 m span, 600–800 km; FCC: 1M sats, 100 kW/t, 1 Mt/yr | merger Feb 2026; IPO raised $86B (Jun 2026), stock −50% by Jul | prototypes early 2027; "1 GW/yr end-2027" | [[intel/raw/2026-02-02-via-satellite-spacex-xai-fcc-million-satellites]], [[intel/raw/2026-04-22-tnw-spacex-ipo-orbital-dc-risk-disclosure]] |
+| **SpaceX / xAI** | AI1 sat 150 kW peak, 70 m span, 600–800 km; FCC: 1M sats, 100 kW/t, 1 Mt/yr | merger Feb 2026; IPO raised $86B (Jun 2026), stock −50% by Jul | prototypes early 2027; "1 GW/yr end-2027"; **FCC licence "Starmind" granted in part 2026-11-25** — 1M sats, 500–1,002 km, above-600 km deployment deferred pending debris plan, milestones 1 sat by 2033 → all by 2040; Nvidia "Kyber Galaxy" orbital rack co-designed, launches from 2027 | [[intel/raw/2026-02-02-via-satellite-spacex-xai-fcc-million-satellites]], [[intel/raw/2026-04-22-tnw-spacex-ipo-orbital-dc-risk-disclosure]], [[intel/raw/2026-11-25-fcc-spacex-starmind-odc-grant]], [[intel/raw/2026-12-01-yahoo-finance-nvidia-kyber-galaxy-spacex]] |
 | **Starcloud** (ex-Lumen Orbit) | SC-2 8 kW (2027) → SC-3 200 kW / 3 t on Starship (2028–29); FCC 88,000 sats; next sat mines Bitcoin | $170M A @ $1.1B (Mar 2026) + $250M A-ext @ $2.3B (Aug 2026); Nvidia $25M | SC-1 flown Nov 2025 (H100, Capella SAR) | [[intel/raw/2026-08-21-techcrunch-starcloud-250m-series-a-extension]], [[intel/raw/2026-10-04-wikipedia-starcloud]] |
 | **Cowboy Space** (ex-Aetherflux) | 1 MW nodes, 20–25 t, ~800 GPUs, all-optical, own rocket; FCC "Stampede" 20,000 sats | $50M A (2025) + $275M B @ $2B (May 2026); DoD OECIF multi-year support | Reason-1 launched 2026-10-01 (power-beaming + optics/thermal demo, no compute); Reason-2 optical downlink 2027; first MW node end-2028 | [[intel/raw/2026-05-11-techcrunch-cowboy-space-275m-series-b]], [[intel/raw/2026-05-18-satnews-cowboy-stampede-fcc-20000]], [[intel/raw/2026-10-01-businesswire-cowboy-reason-1-power-beaming]] |
 | **Blue Origin "Project Sunrise"** | FCC 51,600 sats, 500–1,800 km SSO; TeraWave backhaul; no per-sat power disclosed (ambition indeterminate ~20×) | corporate | 0 flown; New Glenn pad out > 1 yr | [[intel/raw/2026-03-20-newspaceeconomy-blue-origin-project-sunrise-fcc]] |
-| **Google Suncatcher** | 81-sat formation, TPUs, dawn-dusk SSO; R&D "moonshot" | corporate; Planet builds | MVP flown 2026-10-01 (4 Trillium TPUs, ~1 kW, 15-min bursts); 2-sat laser demo 2027 | [[intel/raw/2026-10-01-google-blog-suncatcher-prototype-in-orbit]], [[intel/raw/2025-11-04-planet-build-operate-suncatcher-platform]] |
+| **Google Suncatcher** | 81-sat formation, TPUs, dawn-dusk SSO; R&D "moonshot" | corporate; Planet builds | MVP flown 2026-10-01 (4 Trillium TPUs, ~1 kW, 15-min bursts); 2-sat laser demo 2027; **rack-capacity satellites on New Glenn, Q1 2029** (count undisclosed) | [[intel/raw/2026-10-01-google-blog-suncatcher-prototype-in-orbit]], [[intel/raw/2025-11-04-planet-build-operate-suncatcher-platform]], [[intel/raw/2026-11-19-google-blog-suncatcher-new-glenn-2029]] |
 | **Orbital (LA) + Reflex Aerospace (Munich)** | up to 100,000 sats × ~250 kW; Reflex exclusive bus | $5M pre-seed; Reflex €59M | none | [[intel/raw/2026-09-16-exterra-orbital-reflex-aerospace-german-bus]] |
 | **Space.IDC** (CN; STAR.VISION + Dongfang Xinglian) | > 1,080 laser-linked sats (> 360 compute tier, SSO); G1 11.5 kW / G2 48 kW / G3 140 kW; full build 2035 | CNY 10B (~$1.49B) state-bank **credit**, ≥ CNY 1B phase one | none; first sat Q4 2027 | [[intel/raw/2026-10-01-mediasat-china-space-idc-computing-constellation]] |
-| **Thales Alenia ASCEND** (EU, Horizon Europe) | 10 MW modules, 35,000 m² PV each; **1 GW before 2050**; needs 10× cleaner launcher, in-orbit robotic assembly | undisclosed study budget | PoC architecture 2031 | [[intel/raw/2024-06-27-thales-alenia-ascend-feasibility-results]] |
+| **Thales Alenia ASCEND** (EU, Horizon Europe) | 10 MW modules, 35,000 m² PV each; **1 GW before 2050**; needs 10× cleaner launcher, in-orbit robotic assembly | undisclosed study budget | PoC architecture 2031; **Thales Alenia + Cisco** European ODC system announced 2026-12-02, "full operation early 2030s", no capacity or budget (link to ASCEND not stated) | [[intel/raw/2024-06-27-thales-alenia-ascend-feasibility-results]], [[intel/raw/2026-12-03-satnews-thales-alenia-cisco-european-odc]] |
 
 Demand signals: Anthropic–SpaceX "multiple GW orbital" agreement
 ([[intel/raw/2026-05-06-anthropic-spacex-compute-deal-orbital-gigawatts]]); Eric Schmidt's
@@ -35,7 +35,10 @@ Regulatory queue: the FCC has accepted **four** data-centre constellations for r
 1M, ~88,000, ~51,600 and ~100,000 satellites, 1,239,600 in total — and declined to set
 large-constellation standards yet; the US Office of Space Commerce opened a certification
 pilot that names orbital data centres
-([[intel/raw/2026-10-01-wilmerhale-orbital-data-centers-legal-reality]]).
+([[intel/raw/2026-10-01-wilmerhale-orbital-data-centers-legal-reality]]). *Update 2026-12-19:*
+the largest of the four (SpaceX, 1M) was **granted in part on 2026-11-25** (DA 26-1273); only the
+two sub-600 km altitude bands of six are deployable without a further debris filing, and the first
+satellite is due by 2033, not 2027 ([[intel/raw/2026-11-25-fcc-spacex-starmind-odc-grant]]).
 China has a second, flying programme — Three-Body (ADA Space + Zhejiang Lab, ~12 computing sats
 in orbit, reported) — and Space.IDC is financed by bank credit, not venture equity
 ([[intel/raw/2026-10-01-mediasat-china-space-idc-computing-constellation]]). Of the 1,239,600
@@ -64,7 +67,9 @@ TOPS/W; SEK 17.3M/quarter revenue, −SEK 13M operating result —
 EDGX (BE; Sterna ≥ 100 TOPS Q2 2026, Morus ≥ 250 TOPS 2027, ESA ARTES —
 [[intel/raw/2024-10-08-esa-artes-edgx-ascend-dpu-family]]), D-Orbit (IT; ION hosted compute,
 €150M Series C — [[intel/raw/2024-09-27-europeanspaceflight-d-orbit-series-c-150m]]), Ramon.Space
-(rad-hard, [[intel/raw/2023-06-28-ramonspace-26m-series-b-space-computing]]). The compute
+(rad-hard, [[intel/raw/2023-06-28-ramonspace-26m-series-b-space-computing]]; now described as
+Denver-based with UK/DE/IL offices, **$124M Series B led by PSG, Micron strategic, 2026-11-17**,
+valuation undisclosed — [[intel/raw/2026-11-17-satnews-ramon-space-124m-series-b]]). The compute
 curve is moving to COTS GPUs 10–30× more efficient than the FPGA generation.
 
 ## C · Enabling layers
@@ -100,6 +105,7 @@ Reflex Aerospace; Planet (Owl bus for Suncatcher).
 | EOCognitiveLab (Φsat evolution + 3CS4EO) | not published | info day 2026-09-29 | 2-sat **open federated constellation**, onboard compute, open ISL — [[intel/raw/2026-09-29-esa-indico-eocognitivelab-info-day]] |
 | InCubed (Φ-lab) | €0.3–4M/project, **80% SME co-funding**; €130M to date | rolling | funds AI-eXpress, Ubotica — [[intel/raw/2026-06-16-innovationnewsnetwork-incubed-7-26m-call]] |
 | ARTES 4.0 "ASCEND" (EDGX) | undisclosed | 2026–28 | ≥ 100/250 TOPS DPUs |
+| ScyLight "CASAS" phase 1 (NeuralAgent, DE) | undisclosed | contract 2026-12-16 | AI satellite swarms sharing compute and routing without central control; SWAN testbed ≥ 5 × 16U — [[intel/raw/2026-12-16-orbital-wire-esa-casas-neuralagent]] |
 | HydRON | E1 $39M, E3 €18.6M | 2024–26 awards | Tbps multi-orbit optical |
 | Horizon Europe ASCEND (Thales) | undisclosed | 1 GW by 2050 | GW sovereign cloud |
 | US: New Horizon Act / DIU pilot | $220M FY27 | 2026 bill | orbital DC pilot — [[intel/raw/2026-06-12-airandspaceforces-new-horizon-act-orbital-dc]] |
@@ -113,7 +119,7 @@ Naming clash: Horizon-Europe ASCEND (Thales, GW cloud) ≠ ESA ARTES ASCEND (EDG
 |---|---|
 | Seed | Satlyt $8M · Sophia $10M + $3.5M · Lonestar $6.6M |
 | Series A | Ubotica $11M · Starcloud $170M (@ $1.1B) |
-| Series B/C | Cowboy $275M (@ $2B) · Starcloud $250M ext (@ $2.3B) · Muon $250M (@ $1.5B) · D-Orbit €150M · Open Cosmos €300M |
+| Series B/C | Cowboy $275M (@ $2B) · Starcloud $250M ext (@ $2.3B) · Muon $250M (@ $1.5B) · D-Orbit €150M · Open Cosmos €300M · Ramon.Space $124M (hardware, Nov 2026, valuation undisclosed) |
 | Sector | > $3B invested by Apr 2026, > 35 companies (ABI); Morgan Stanley counts 43 in the supply chain |
 
 A European kW-class EO node would raise against Ubotica/Satlyt-sized rounds ($8–11M), not
@@ -148,6 +154,18 @@ Starcloud's.
 - [ ] 2026-10-12: FCC NEPA determination of 2026-09-30 on ODC filings and the Space Modernization
   Order FCC 26-47 — cited by WilmerHale, not opened; outcome unknown
   ([[intel/raw/2026-10-01-wilmerhale-orbital-data-centers-legal-reality]])
+  — 2026-12-19: the Starmind order cites an **October 2026 Commission NEPA Order (FCC 26-64)**:
+  Commission-licensed space operations are not a major Federal action; FCC 26-64 itself not opened
+  ([[intel/raw/2026-11-25-fcc-spacex-starmind-odc-grant]])
 - [ ] 2026-10-12: GAO-26-109012 "Data Centers in Space" (2026-04-28) — primary not yet captured
 - [ ] 2026-10-12: Chinese programmes (Three-Body, Space.IDC) — primary sources (ITHome, Zhejiang Lab)
   not opened; FLOPS precision unknown
+- [ ] 2026-12-19: Sophia Space reported its operating system deployed on Kepler satellites
+  (2026-11-19) — SpaceNews paywalled, press release 403; not captured
+- [ ] 2026-12-19: SpaceNews "European companies seek supporting roles on orbital data center
+  projects" (2026-11-25) — 429/paywall, not opened; bears directly on gap 1 below
+- [ ] 2026-12-19: Cowboy Space launch vehicle details (SpaceNews 2026-10-27) — not opened;
+  Cowboy and Starcloud reportedly named to the OSC certification-pilot cohort 2026-11-12 (snippet,
+  not opened)
+- [ ] 2026-12-19: Kyber Galaxy — no kW, GPU count or mass published; tier A is now SpaceX + Nvidia
+  co-designed, while the March partner list (no SpaceX) covers the Space-1 module
