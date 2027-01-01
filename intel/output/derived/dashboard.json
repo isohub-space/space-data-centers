@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-19T00:31:19+00:00",
+ "generated": "2027-01-01T15:04:06+00:00",
  "counts": {
-  "sources": 134,
+  "sources": 141,
   "by_theme": {
-   "market/europe": 30,
+   "market/europe": 31,
    "space/eo-edge": 29,
-   "space/launch": 28,
+   "space/launch": 29,
    "market/startups": 26,
    "research/paper": 25,
    "space/optical-isl": 17,
@@ -30,6 +30,7 @@
    "The Register": 2,
    "Satnews": 2,
    "Google (The Keyword blog)": 2,
+   "Axiom Space (press release)": 2,
    "Microsoft Azure blog": 1,
    "NTT R&D (technical overview)": 1,
    "Ramon.Space (press release)": 1,
@@ -41,8 +42,7 @@
    "Starcloud (Lumen Orbit) white paper": 1,
    "ESA Connectivity & Secure Communications (ARTES project page)": 1,
    "arXiv (v1 2025-03-05; v4 2026-05-20)": 1,
-   "Satellogic (company blog)": 1,
-   "Axiom Space (press release) + Axiom ODC product page": 1
+   "Satellogic (company blog)": 1
   },
   "by_month": {
    "2022-04": 1,
@@ -76,7 +76,7 @@
    "2026-09": 12,
    "2026-10": 18,
    "2026-11": 5,
-   "2026-12": 5
+   "2026-12": 12
   }
  },
  "sources": [
@@ -2977,6 +2977,26 @@
    "sweep": "2026-W51"
   },
   {
+   "id": "2026-12-01-nvidia-geonemo-geospatial-agents-orbit",
+   "date": "2026-12-01",
+   "publisher": "NVIDIA Blog",
+   "title": "NVIDIA GeoNeMo — open toolkit for geospatial agents \"from Earth to orbit\"",
+   "url": "https://blogs.nvidia.com/blog/geonemo/",
+   "tags": [
+    "sdc",
+    "eo/edge",
+    "player/nvidia",
+    "tech/software"
+   ],
+   "primary": "this blog post (company primary; no documentation, licence or benchmarks opened)",
+   "primary_checked": false,
+   "relevance": [
+    "The dominant GPU vendor now ships a free **software layer for onboard EO agents** — it commoditises the"
+   ],
+   "captured": "2027-01-01",
+   "sweep": "2026-W53"
+  },
+  {
    "id": "2026-12-01-yahoo-finance-nvidia-kyber-galaxy-spacex",
    "date": "2026-12-01",
    "publisher": "Yahoo Finance",
@@ -3019,6 +3039,28 @@
    "sweep": "2026-W51"
   },
   {
+   "id": "2026-12-14-arxiv-kaist-dual-layer-odc-llm-inference",
+   "date": "2026-12-14",
+   "publisher": "arXiv (math.OC) — KAIST and Sejong University, 4 authors",
+   "title": "Joint Constellation Design for a Dual-Layer Orbital Data Center Providing LLM Inference Services",
+   "url": "https://arxiv.org/abs/2612.22339",
+   "tags": [
+    "sdc",
+    "space/orbital-compute",
+    "tech/constellation-design",
+    "tech/radiation",
+    "literature/arxiv"
+   ],
+   "primary": "this preprint (v1 2026-12-14, v2 2026-12-18; abstract and HTML full text opened, first ~70% read)",
+   "primary_checked": true,
+   "relevance": [
+    "An independent academic design lands at **~0.2 t per kW** and 215 launches for under 10 MW of",
+    "Radiation is treated as a spares-and-shielding budget (4 mm Al, tens of spare satellites), not a"
+   ],
+   "captured": "2027-01-01",
+   "sweep": "2026-W53"
+  },
+  {
    "id": "2026-12-14-arxiv-ntnu-hypso2-onboard-georeferencing",
    "date": "2026-12-14",
    "publisher": "arXiv (eess.IV) — NTNU, Department of Electronic Systems, Trondheim",
@@ -3040,6 +3082,28 @@
    ],
    "captured": "2026-12-19",
    "sweep": "2026-W51"
+  },
+  {
+   "id": "2026-12-16-axiomspace-pqc-live-migration-kepler",
+   "date": "2026-12-16",
+   "publisher": "Axiom Space (press release)",
+   "title": "Axiom Space — post-quantum-encrypted AI workload live-migrated between Kepler satellites",
+   "url": "https://www.axiomspace.com/release/axiom-space-demonstrates-post-quantum-encrypted-ai-workload-orchestration-and-live-migration-on-kepler-satellites",
+   "tags": [
+    "sdc",
+    "player/axiom-space",
+    "player/kepler",
+    "space/orbital-compute",
+    "security/pqc"
+   ],
+   "primary": "this release (company primary; no technical paper or telemetry published)",
+   "primary_checked": false,
+   "relevance": [
+    "The only flying commercial ODC has moved from \"links confirmed\" to **workload mobility** — the pass-gap",
+    "NOAA as a government software tenant is a template for a European institutional anchor (EUMETSAT/ESA)."
+   ],
+   "captured": "2027-01-01",
+   "sweep": "2026-W53"
   },
   {
    "id": "2026-12-16-orbital-wire-esa-casas-neuralagent",
@@ -3083,13 +3147,96 @@
    ],
    "captured": "2026-12-19",
    "sweep": "2026-W51"
+  },
+  {
+   "id": "2026-12-17-swf-2026-year-in-review",
+   "date": "2026-12-17",
+   "publisher": "Secure World Foundation — \"2026 Year in Review\" (Insight, December 2026)",
+   "title": "Secure World Foundation — 2026 Year in Review: orbital data centres as the year's sustainability issue",
+   "url": "https://www.swfound.org/publications-and-reports/2026-year-in-review-insight-december-2026",
+   "tags": [
+    "sdc",
+    "sceptic",
+    "space/debris",
+    "regulation/fcc"
+   ],
+   "primary": "this page (opened); relayed by New Space Economy 2026-12-21 (opened, adds applicant list)",
+   "primary_checked": true,
+   "relevance": [
+    "Sustainability scrutiny now targets ODC mega-filings by name; a small, low, re-entering EO node is on"
+   ],
+   "captured": "2027-01-01",
+   "sweep": "2026-W53"
+  },
+  {
+   "id": "2026-12-21-ukspace-open-cosmos-zaitra-onboard-ai",
+   "date": "2026-12-21",
+   "publisher": "UKspace (trade association news page)",
+   "title": "Open Cosmos + ZAITRA — third-party onboard AI on the OpenConstellation 1.0 EO fleet",
+   "url": "https://www.ukspace.org/new-ai-technology-creates-intelligent-satellites-that-make-decisions-in-space-before-data-reaches-the-ground/",
+   "tags": [
+    "sdc",
+    "eo/edge",
+    "player/open-cosmos",
+    "market/europe",
+    "programme/esa-incubed"
+   ],
+   "primary": "Open Cosmos / ZAITRA release (not located; UKspace page opened)",
+   "primary_checked": true,
+   "relevance": [
+    "**Direct competitor for the Entrant's product in Europe**: Europe's best-funded small-sat operator"
+   ],
+   "captured": "2027-01-01",
+   "sweep": "2026-W53"
+  },
+  {
+   "id": "2026-12-21-wikipedia-starship-flight-16",
+   "date": "2026-12-21",
+   "publisher": "Wikipedia — \"Starship flight 16\" (living page, read 2027-01-01)",
+   "title": "Starship flight 16 — first flight with both stages caught; 5th Starship flight of 2026",
+   "url": "https://en.wikipedia.org/wiki/Starship_flight_16",
+   "tags": [
+    "sdc",
+    "space/launch",
+    "player/spacex",
+    "launch/starship"
+   ],
+   "primary": "SpaceX launch webcast / updates (not opened); date = flight date",
+   "primary_checked": false,
+   "relevance": [
+    "Full reuse of both stages is now demonstrated once — the precondition for Google's cost curve — but"
+   ],
+   "captured": "2027-01-01",
+   "sweep": "2026-W53"
+  },
+  {
+   "id": "2026-12-31-fcc-starcloud-odc-grant",
+   "date": "2026-12-31",
+   "publisher": "FCC Space Bureau — Memorandum Opinion and Order and Authorization DA 26-1400 (PDF, opened)",
+   "title": "FCC — Starcloud 88,000-satellite orbital data-centre system granted with conditions (DA 26-1400)",
+   "url": "https://docs.fcc.gov/public/attachments/DA-26-1400A1.pdf",
+   "tags": [
+    "sdc",
+    "regulation/fcc",
+    "player/starcloud",
+    "space/orbital-compute",
+    "space/debris"
+   ],
+   "primary": "this order (opened; 8-page PDF)",
+   "primary_checked": false,
+   "relevance": [
+    "The two largest GW-class applicants now both hold conditioned US licences on the same **2033–2040",
+    "The first regulatory reference to an on-orbit anomaly of a flown COTS-GPU satellite (Starcloud-1) is a"
+   ],
+   "captured": "2027-01-01",
+   "sweep": "2026-W53"
   }
  ],
  "wiki": [
   {
    "id": "eo-edge-compute-value-chain",
    "title": "EO edge compute — the time-to-insight value chain",
-   "updated": "2026-12-19",
+   "updated": "2027-01-01",
    "lede": "The Entrant's hypothesis ([[scenario/entrant]]): the end-to-end Earth-observation chain with processing *inside* it — collection → optical links → in-orbit compute → insight delivery — measured by **time-to-insight**. This note is what the evidence says about that chain: where the bottleneck is, who pays, what works, and the bar an in-orbit service has to beat.",
    "open_items": [
     "EUMETSAT's position on onboard processing (nothing found)",
@@ -3098,46 +3245,50 @@
     "Kepler ODC node compute hardware (unverified)",
     "2026-12-19: \"honest range 40–60% when customers want pixels\" is contradicted for AOI-cropped",
     "2026-12-19: Satellogic Merlin — no commissioning result or measured latency found two months",
-    "2026-12-19: ESA CASAS (SWAN testbed, ≥ 5 × 16U) — tenant / partner route for the Entrant's"
+    "2026-12-19: ESA CASAS (SWAN testbed, ≥ 5 × 16U) — tenant / partner route for the Entrant's",
+    "2027-01-01: the hosting platform is being commoditised from two sides — Open Cosmos rents onboard",
+    "2027-01-01: Satellogic Merlin — still no measured latency found at end-2026"
    ]
   },
   {
    "id": "indicators",
    "title": "Indicators — dated observations",
-   "updated": "2026-12-19",
+   "updated": "2027-01-01",
    "lede": "The handful of numbers that move the positioning question, kept as **dated observations** so the dashboard can draw them over time. One row per observation; rows are **appended, never edited** (a corrected value is a new row with a note). The monthly sweep adds a row whenever a new source gives a new value for an indicator.",
    "open_items": [
     "Starship flights and payload per flight — append a row per flight",
     "Rideshare price list for 2027",
     "Next priced round of any orbital-compute startup (valuation, cumulative funding)",
     "Measured EO insight latency (Satellogic Merlin after commissioning; any onboard service)",
-    "2026-12-19: Starship F15 (2026-11-13) payload mass not published — 26 Starlink V3, no tonnage"
+    "2026-12-19: Starship F15 (2026-11-13) payload mass not published — 26 Starlink V3, no tonnage",
+    "2027-01-01: Starship F16 (2026-12-21) payload mass not published — 24 Starlink V3, no tonnage"
    ]
   },
   {
    "id": "orbital-compute-launch-economics",
    "title": "Orbital compute — launch economics and the cost gap",
-   "updated": "2026-12-19",
+   "updated": "2027-01-01",
    "lede": "**Claim under test:** orbital data centres become cost-competitive with terrestrial ones when launch reaches ~$200/kg. Every optimist case (Google, SpaceX, Starcloud) rests on that number; every sceptic case shows how far away it is. The binding constraint is **launch cadence and tonnage**, not physics — and today's demonstrated reality is two orders of magnitude short.",
    "open_items": [
     "*Joule* publication of the Google paper (cell.com returned 403) — confirm 370,000 t",
     "Starship flights per year and tonnage — the leading indicator for the whole sector",
     "Transporter price list 2027 (rising or flat?) — 2026-12-19: rising, $7,500/kg for 2027",
     "2026-12-19: heavy alternatives both slipped into 2027 (New Glenn RTF January, Neutron",
+    "2027-01-01: 2026 closed at 5 Starship flights (F16 on 2026-12-21, both stages caught); the",
     "McKinsey \"case for data centers in space\" (503 on fetch) — $500/kg threshold unverified"
    ]
   },
   {
    "id": "orbital-compute-physical-constraints",
    "title": "Orbital compute — physical constraints",
-   "updated": "2026-12-19",
+   "updated": "2027-01-01",
    "lede": "What limits a compute satellite before money does: **mass per kilowatt**, **heat rejection**, **radiation**, **obsolescence**, and the **environment** it leaves behind. The economics in [[intel/wiki/orbital-compute-launch-economics]] inherit every number here.",
    "open_items": []
   },
   {
    "id": "orbital-data-center-landscape",
    "title": "Orbital data-centre landscape",
-   "updated": "2026-12-19",
+   "updated": "2027-01-01",
    "lede": "Who is building orbital compute, by **workload class** — because the class, not the logo, decides whether a player is in the Entrant's market. Three tiers: (A) GW-scale AI compute bets, (B) kW-class edge / space-native processing (the only tier with revenue), (C) the enabling layers (relay, bus, chips, programmes). Economics in [[intel/wiki/orbital-compute-launch-economics]]; the EO segment in detail in [[intel/wiki/eo-edge-compute-value-chain]].",
    "open_items": [
     "ODC Orbital Data Center GmbH (Neubiberg, HRB 293209) — registry entry only; product?",
@@ -3152,7 +3303,11 @@
     "2026-12-19: Sophia Space reported its operating system deployed on Kepler satellites",
     "2026-12-19: SpaceNews \"European companies seek supporting roles on orbital data center",
     "2026-12-19: Cowboy Space launch vehicle details (SpaceNews 2026-10-27) — not opened;",
-    "2026-12-19: Kyber Galaxy — no kW, GPU count or mass published; tier A is now SpaceX + Nvidia"
+    "2026-12-19: Kyber Galaxy — no kW, GPU count or mass published; tier A is now SpaceX + Nvidia",
+    "2027-01-01: the \"four accepted FCC data-centre applications\" count is **contradicted** — a",
+    "2027-01-01: Starcloud-1 \"anomalies\" cited by the FCC — nature undisclosed; Starcloud letter of",
+    "2027-01-01: gap 1 below (\"absent as a kW-class operator\") is **weakened** — Open Cosmos now",
+    "2027-01-01: Sophia Space TILE demo reportedly moved to 2028 (tracker snippet, not opened) vs 2027"
    ]
   }
  ],
@@ -3186,6 +3341,14 @@
    "item": "2026-12-19: ESA CASAS (SWAN testbed, ≥ 5 × 16U) — tenant / partner route for the Entrant's"
   },
   {
+   "note": "eo-edge-compute-value-chain",
+   "item": "2027-01-01: the hosting platform is being commoditised from two sides — Open Cosmos rents onboard"
+  },
+  {
+   "note": "eo-edge-compute-value-chain",
+   "item": "2027-01-01: Satellogic Merlin — still no measured latency found at end-2026"
+  },
+  {
    "note": "indicators",
    "item": "Starship flights and payload per flight — append a row per flight"
   },
@@ -3206,6 +3369,10 @@
    "item": "2026-12-19: Starship F15 (2026-11-13) payload mass not published — 26 Starlink V3, no tonnage"
   },
   {
+   "note": "indicators",
+   "item": "2027-01-01: Starship F16 (2026-12-21) payload mass not published — 24 Starlink V3, no tonnage"
+  },
+  {
    "note": "orbital-compute-launch-economics",
    "item": "*Joule* publication of the Google paper (cell.com returned 403) — confirm 370,000 t"
   },
@@ -3220,6 +3387,10 @@
   {
    "note": "orbital-compute-launch-economics",
    "item": "2026-12-19: heavy alternatives both slipped into 2027 (New Glenn RTF January, Neutron"
+  },
+  {
+   "note": "orbital-compute-launch-economics",
+   "item": "2027-01-01: 2026 closed at 5 Starship flights (F16 on 2026-12-21, both stages caught); the"
   },
   {
    "note": "orbital-compute-launch-economics",
@@ -3276,6 +3447,22 @@
   {
    "note": "orbital-data-center-landscape",
    "item": "2026-12-19: Kyber Galaxy — no kW, GPU count or mass published; tier A is now SpaceX + Nvidia"
+  },
+  {
+   "note": "orbital-data-center-landscape",
+   "item": "2027-01-01: the \"four accepted FCC data-centre applications\" count is **contradicted** — a"
+  },
+  {
+   "note": "orbital-data-center-landscape",
+   "item": "2027-01-01: Starcloud-1 \"anomalies\" cited by the FCC — nature undisclosed; Starcloud letter of"
+  },
+  {
+   "note": "orbital-data-center-landscape",
+   "item": "2027-01-01: gap 1 below (\"absent as a kW-class operator\") is **weakened** — Open Cosmos now"
+  },
+  {
+   "note": "orbital-data-center-landscape",
+   "item": "2027-01-01: Sophia Space TILE demo reportedly moved to 2028 (tracker snippet, not opened) vs 2027"
   }
  ],
  "tables": [
@@ -3432,7 +3619,7 @@
     {
      "": "Axiom + Kepler",
      "Flying?": "yes, operational",
-     "Edge": "relay-integrated, SDA optical, Red Hat; node-to-node link and post-quantum crypto pitch (Oct 2026, 2026-10-06-axiomspace-arc-orbital-compute-pqc-update)",
+     "Edge": "relay-integrated, SDA optical, Red Hat; node-to-node link and post-quantum crypto pitch (Oct 2026, 2026-10-06-axiomspace-arc-orbital-compute-pqc-update); live encrypted workload migrated satellite-to-satellite, NOAA CRADA, service from 2027 (Dec 2026, 2026-12-16-axiomspace-pqc-live-migration-kepler)",
      "Weakness vs the Entrant": "general PED and secure sovereign processing, not EO-specific; no workload metrics published"
     },
     {
@@ -3440,6 +3627,18 @@
      "Flying?": "yes, 3 sats",
      "Edge": "multi-tenant, InCubed-funded, Eni/IBM tenants",
      "Weakness vs the Entrant": "FPGA-class compute"
+    },
+    {
+     "": "Open Cosmos + ZAITRA (UK/EU)",
+     "Flying?": "yes — third-party app demo on OpenConstellation 1.0 (2026-12-21)",
+     "Edge": "Europe's best-funded small-sat operator hosting partner AI apps (Insight Partner Program); InCubed-funded target/cloud filtering; Φsat-2 heritage",
+     "Weakness vs the Entrant": "\"minutes\" unmeasured; no fleet size, saving or price published — 2026-12-21-ukspace-open-cosmos-zaitra-onboard-ai"
+    },
+    {
+     "": "Nvidia GeoNeMo (software, US)",
+     "Flying?": "toolkit, no flight named",
+     "Edge": "open geospatial-agent toolkit for Jetson onboard + ground; Planet, Esri, Loft Orbital users",
+     "Weakness vs the Entrant": "no benchmarks; a commodity layer, not a service — 2026-12-01-nvidia-geonemo-geospatial-agents-orbit"
     },
     {
      "": "Edge Aerospace (LU)",
@@ -3665,6 +3864,15 @@
      "Kind": "derived",
      "Note": "F12–F15, as of 2026-11-13; no F16 found by 2026-12-19",
      "Source": "2026-11-13-wikipedia-starship-flight-15"
+    },
+    {
+     "Indicator": "starship-flights-per-year",
+     "Unit": "flights",
+     "Date": "2026",
+     "Value": "5",
+     "Kind": "derived",
+     "Note": "F12–F16, full year; F16 on 2026-12-21 (both stages caught)",
+     "Source": "2026-12-21-wikipedia-starship-flight-16"
     }
    ]
   },
@@ -3707,8 +3915,8 @@
     {
      "": "Starship flights/yr",
      "Assumed by the $200/kg case": "180",
-     "Demonstrated (2026-10-04)": "5 (2025), 4 (2026: F12–F15, last 2026-11-13) → ~4/yr",
-     "Gap": "36–45×"
+     "Demonstrated (2026-10-04)": "5 (2025), 5 (2026: F12–F16, last 2026-12-21) → 5/yr",
+     "Gap": "36×"
     },
     {
      "": "Payload per flight",
@@ -3719,8 +3927,8 @@
     {
      "": "Tonnage/yr",
      "Assumed by the $200/kg case": "~37,000 t",
-     "Demonstrated (2026-10-04)": "~115 t (2026 YTD)",
-     "Gap": "~320×"
+     "Demonstrated (2026-10-04)": "~115 t (2026, F12–F14 only; F15/F16 mass unpublished)",
+     "Gap": "~320× (upper bound)"
     },
     {
      "": "Success rate",
@@ -3892,6 +4100,12 @@
      "$\\alpha$ (kg/kW)": "50–75",
      "Status": "paper",
      "Source": "2026-08-27-arxiv-turyshev-odc-operations-maintenance"
+    },
+    {
+     "Design": "KAIST dual-layer LLM-inference design: 572 kg per satellite, 2 × H100 at 2.55 kW compute, 4 mm Al shielding (derived 572 ÷ 2.55; compute-power basis, bus power not given → upper bound)",
+     "$\\alpha$ (kg/kW)": "≤ 224",
+     "Status": "paper",
+     "Source": "2026-12-14-arxiv-kaist-dual-layer-odc-llm-inference"
     }
    ]
   },
@@ -3979,8 +4193,8 @@
      "Player": "Starcloud (ex-Lumen Orbit)",
      "Plan": "SC-2 8 kW (2027) → SC-3 200 kW / 3 t on Starship (2028–29); FCC 88,000 sats; next sat mines Bitcoin",
      "Funding / scale": "$170M A @ $1.1B (Mar 2026) + $250M A-ext @ $2.3B (Aug 2026); Nvidia $25M",
-     "First hardware": "SC-1 flown Nov 2025 (H100, Capella SAR)",
-     "Source": "2026-08-21-techcrunch-starcloud-250m-series-a-extension, 2026-10-04-wikipedia-starcloud"
+     "First hardware": "SC-1 flown Nov 2025 (H100, Capella SAR; FCC cites on-orbit anomalies); FCC licence granted 2026-12-31 — 88,000 sats, 600–850 km SSO, no altitude deferral, bond waived, 1 sat by 2033 → all by 2040",
+     "Source": "2026-08-21-techcrunch-starcloud-250m-series-a-extension, 2026-10-04-wikipedia-starcloud, 2026-12-31-fcc-starcloud-odc-grant"
     },
     {
      "Player": "Cowboy Space (ex-Aetherflux)",
@@ -4040,9 +4254,9 @@
     {
      "Player": "Axiom Space + Kepler",
      "Offer": "2 ODC nodes, now \"ARC 1/2\", on Kepler relay sats; 2.5 Gbps SDA optical; Red Hat Device Edge; EO/PED, sovereign cloud; post-quantum crypto pitch (ground demo done, on-orbit next)",
-     "Status": "operational since 2026-01-11 — the only commercial ODC flying; ARC-to-ARC and ARC-to-ground links confirmed 2026-10-06; still no workload metrics",
+     "Status": "operational since 2026-01-11 — the only commercial ODC flying; ARC-to-ARC and ARC-to-ground links confirmed 2026-10-06; live PQC-encrypted workload migrated satellite-to-satellite 2026-12-16; NOAA CRADA; customer service from 2027; still no workload metrics",
      "Funding": "corporate",
-     "Source": "2025-04-07-axiomspace-odc-nodes-press-release, 2026-01-11-kepler-first-tranche-optical-relay-satellites, 2026-10-06-axiomspace-arc-orbital-compute-pqc-update"
+     "Source": "2025-04-07-axiomspace-odc-nodes-press-release, 2026-01-11-kepler-first-tranche-optical-relay-satellites, 2026-10-06-axiomspace-arc-orbital-compute-pqc-update, 2026-12-16-axiomspace-pqc-live-migration-kepler"
     },
     {
      "Player": "Satlyt",
@@ -4092,6 +4306,13 @@
      "Status": "3 sats, last 2025-11-28",
      "Funding": "ESA InCubed",
      "Source": "2025-11-28-planetek-ai-express-third-satellite"
+    },
+    {
+     "Player": "Open Cosmos (UK) + ZAITRA",
+     "Offer": "Edge Computing Framework: third-party onboard AI apps on OpenConstellation 1.0 EO sats (\"Insight Partner Program\"); ZAITRA SKAISEN target/cloud filtering",
+     "Status": "demo 2026-12-21, delivery \"in minutes\" (unmeasured)",
+     "Funding": "€300M (Open Cosmos); ZAITRA via ESA InCubed",
+     "Source": "2026-12-21-ukspace-open-cosmos-zaitra-onboard-ai"
     },
     {
      "Player": "Ubotica (IE)",
@@ -4263,9 +4484,20 @@
    "first_captured": "2026-12-19",
    "last_captured": "2026-12-19",
    "cumulative": 134
+  },
+  {
+   "week": "2026-W53",
+   "added": 7,
+   "by_theme": {
+    "market/europe": 1,
+    "space/launch": 1
+   },
+   "first_captured": "2027-01-01",
+   "last_captured": "2027-01-01",
+   "cumulative": 141
   }
  ],
- "latest_sweep": "2026-W51",
+ "latest_sweep": "2026-W53",
  "indicators": [
   {
    "id": "eo-insight-latency-published",
@@ -4406,6 +4638,14 @@
      "kind": "derived",
      "note": "F12–F15, as of 2026-11-13; no F16 found by 2026-12-19",
      "source": "2026-11-13-wikipedia-starship-flight-15"
+    },
+    {
+     "date": "2026",
+     "x": 2026.5,
+     "value": 5.0,
+     "kind": "derived",
+     "note": "F12–F16, full year; F16 on 2026-12-21 (both stages caught)",
+     "source": "2026-12-21-wikipedia-starship-flight-16"
     }
    ]
   },

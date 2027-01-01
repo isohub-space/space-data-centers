@@ -1,7 +1,7 @@
 ---
 type: concept
 tags: [sdc, intel/wiki, space/orbital-compute, space/thermal, space/radiation, space/debris]
-updated: 2026-12-19
+updated: 2027-01-01
 sources: literature lane + sceptics lane, 2026-10-04 — see [[intel/raw/_index]]
 ---
 # Orbital compute — physical constraints
@@ -23,6 +23,7 @@ literature, and the gap *is* the optimist/sceptic divide:
 | Google's Starlink-v2-mini proxy (575 kg / 28 kW), **no compute radiator** | **20.5** | paper | [[intel/raw/2025-11-22-arxiv-google-suncatcher-system-design]] |
 | Turyshev (JPL) full node incl. structure, shielding, comms | **34–59** | paper | [[intel/raw/2026-04-29-arxiv-turyshev-odc-economic-viability]] |
 | Turyshev with servicing, spares | 50–75 | paper | [[intel/raw/2026-08-27-arxiv-turyshev-odc-operations-maintenance]] |
+| KAIST dual-layer LLM-inference design: 572 kg per satellite, 2 × H100 at 2.55 kW compute, 4 mm Al shielding (derived 572 ÷ 2.55; compute-power basis, bus power not given → upper bound) | **≤ 224** | paper | [[intel/raw/2026-12-14-arxiv-kaist-dual-layer-odc-llm-inference]] |
 
 Flown specific power: Cowboy 44 W/kg, Starcloud-3 67 W/kg, ABI 50 W/kg, SpaceX claim 100
 W/kg. The two lowest $\alpha$ figures assume **500–1,000 W/kg PV** vs ~60 W/kg flown (iROSA).
@@ -151,6 +152,14 @@ servicing logistics at 5.3–9 t/(MW·yr). CMU's Lucia: complexity "amplified by
   lighten SME and research requirements; single authorisation valid EU-wide
   ([[intel/raw/2026-12-17-euperspectives-eu-space-act-parliament-position]]). Effective date: the
   later end of ~2028–30 is now more likely.
+- *Update 2027-01-01:* the FCC granted Starcloud's 88,000-satellite system (600–850 km SSO) on
+  2026-12-31 with **no altitude deferral**, surety bond waived, and the DarkSky/Environment
+  America/PEER programmatic-EIS petition denied; a new condition requires prompt reporting of any
+  satellite unable to hold or change orbit, prompted by **anomalies on Starcloud-1**
+  ([[intel/raw/2026-12-31-fcc-starcloud-odc-grant]]). Secure World Foundation's 2026 review makes ODC
+  mega-filings the year's sustainability issue: 99% disposal success on 1M satellites still leaves
+  **10,000 failures**; ~17,700 operational satellites in mid-December 2026
+  ([[intel/raw/2026-12-17-swf-2026-year-in-review]]).
 
 ## 7 · What this means for the Entrant
 
