@@ -1,7 +1,7 @@
 ---
 type: concept
 tags: [sdc, intel/wiki, space/orbital-compute, market/competitors, market/funding, market/europe]
-updated: 2026-12-19
+updated: 2027-01-01
 sources: startup, incumbent and Europe lanes, 2026-10-04 — see [[intel/raw/_index]]
 ---
 # Orbital data-centre landscape
@@ -18,7 +18,7 @@ layers (relay, bus, chips, programmes). Economics in
 | Player | Plan | Funding / scale | First hardware | Source |
 |---|---|---|---|---|
 | **SpaceX / xAI** | AI1 sat 150 kW peak, 70 m span, 600–800 km; FCC: 1M sats, 100 kW/t, 1 Mt/yr | merger Feb 2026; IPO raised $86B (Jun 2026), stock −50% by Jul | prototypes early 2027; "1 GW/yr end-2027"; **FCC licence "Starmind" granted in part 2026-11-25** — 1M sats, 500–1,002 km, above-600 km deployment deferred pending debris plan, milestones 1 sat by 2033 → all by 2040; Nvidia "Kyber Galaxy" orbital rack co-designed, launches from 2027 | [[intel/raw/2026-02-02-via-satellite-spacex-xai-fcc-million-satellites]], [[intel/raw/2026-04-22-tnw-spacex-ipo-orbital-dc-risk-disclosure]], [[intel/raw/2026-11-25-fcc-spacex-starmind-odc-grant]], [[intel/raw/2026-12-01-yahoo-finance-nvidia-kyber-galaxy-spacex]] |
-| **Starcloud** (ex-Lumen Orbit) | SC-2 8 kW (2027) → SC-3 200 kW / 3 t on Starship (2028–29); FCC 88,000 sats; next sat mines Bitcoin | $170M A @ $1.1B (Mar 2026) + $250M A-ext @ $2.3B (Aug 2026); Nvidia $25M | SC-1 flown Nov 2025 (H100, Capella SAR) | [[intel/raw/2026-08-21-techcrunch-starcloud-250m-series-a-extension]], [[intel/raw/2026-10-04-wikipedia-starcloud]] |
+| **Starcloud** (ex-Lumen Orbit) | SC-2 8 kW (2027) → SC-3 200 kW / 3 t on Starship (2028–29); FCC 88,000 sats; next sat mines Bitcoin | $170M A @ $1.1B (Mar 2026) + $250M A-ext @ $2.3B (Aug 2026); Nvidia $25M | SC-1 flown Nov 2025 (H100, Capella SAR; **FCC cites on-orbit anomalies**); **FCC licence granted 2026-12-31** — 88,000 sats, 600–850 km SSO, no altitude deferral, bond waived, 1 sat by 2033 → all by 2040 | [[intel/raw/2026-08-21-techcrunch-starcloud-250m-series-a-extension]], [[intel/raw/2026-10-04-wikipedia-starcloud]], [[intel/raw/2026-12-31-fcc-starcloud-odc-grant]] |
 | **Cowboy Space** (ex-Aetherflux) | 1 MW nodes, 20–25 t, ~800 GPUs, all-optical, own rocket; FCC "Stampede" 20,000 sats | $50M A (2025) + $275M B @ $2B (May 2026); DoD OECIF multi-year support | Reason-1 launched 2026-10-01 (power-beaming + optics/thermal demo, no compute); Reason-2 optical downlink 2027; first MW node end-2028 | [[intel/raw/2026-05-11-techcrunch-cowboy-space-275m-series-b]], [[intel/raw/2026-05-18-satnews-cowboy-stampede-fcc-20000]], [[intel/raw/2026-10-01-businesswire-cowboy-reason-1-power-beaming]] |
 | **Blue Origin "Project Sunrise"** | FCC 51,600 sats, 500–1,800 km SSO; TeraWave backhaul; no per-sat power disclosed (ambition indeterminate ~20×) | corporate | 0 flown; New Glenn pad out > 1 yr | [[intel/raw/2026-03-20-newspaceeconomy-blue-origin-project-sunrise-fcc]] |
 | **Google Suncatcher** | 81-sat formation, TPUs, dawn-dusk SSO; R&D "moonshot" | corporate; Planet builds | MVP flown 2026-10-01 (4 Trillium TPUs, ~1 kW, 15-min bursts); 2-sat laser demo 2027; **rack-capacity satellites on New Glenn, Q1 2029** (count undisclosed) | [[intel/raw/2026-10-01-google-blog-suncatcher-prototype-in-orbit]], [[intel/raw/2025-11-04-planet-build-operate-suncatcher-platform]], [[intel/raw/2026-11-19-google-blog-suncatcher-new-glenn-2029]] |
@@ -43,13 +43,17 @@ China has a second, flying programme — Three-Body (ADA Space + Zhejiang Lab, ~
 in orbit, reported) — and Space.IDC is financed by bank credit, not venture equity
 ([[intel/raw/2026-10-01-mediasat-china-space-idc-computing-constellation]]). Of the 1,239,600
 satellites in the four accepted FCC applications, 81% are in the largest one
-(1,000,000 ÷ 1,239,600, derived).
+(1,000,000 ÷ 1,239,600, derived). *Update 2027-01-01:* Starcloud's 88,000-satellite system was
+**granted on 2026-12-31** (DA 26-1400) on the same 2033–2040 milestone clock, surety bond waived —
+licensed share now **88%** ((1,000,000 + 88,000) ÷ 1,239,600, derived). A petition decided in that
+order lists **five** ODC file numbers, not four; the fifth is dated 2026-06-24 and is not identified
+([[intel/raw/2026-12-31-fcc-starcloud-odc-grant]]).
 
 ## B · kW-class edge and space-native processing — the tier with revenue
 
 | Player | Offer | Status | Funding | Source |
 |---|---|---|---|---|
-| **Axiom Space + Kepler** | 2 ODC nodes, now "ARC 1/2", on Kepler relay sats; 2.5 Gbps SDA optical; Red Hat Device Edge; EO/PED, sovereign cloud; **post-quantum crypto** pitch (ground demo done, on-orbit next) | **operational since 2026-01-11** — the only commercial ODC flying; ARC-to-ARC and ARC-to-ground links confirmed 2026-10-06; still no workload metrics | corporate | [[intel/raw/2025-04-07-axiomspace-odc-nodes-press-release]], [[intel/raw/2026-01-11-kepler-first-tranche-optical-relay-satellites]], [[intel/raw/2026-10-06-axiomspace-arc-orbital-compute-pqc-update]] |
+| **Axiom Space + Kepler** | 2 ODC nodes, now "ARC 1/2", on Kepler relay sats; 2.5 Gbps SDA optical; Red Hat Device Edge; EO/PED, sovereign cloud; **post-quantum crypto** pitch (ground demo done, on-orbit next) | **operational since 2026-01-11** — the only commercial ODC flying; ARC-to-ARC and ARC-to-ground links confirmed 2026-10-06; **live PQC-encrypted workload migrated satellite-to-satellite 2026-12-16**; NOAA CRADA; customer service from 2027; still no workload metrics | corporate | [[intel/raw/2025-04-07-axiomspace-odc-nodes-press-release]], [[intel/raw/2026-01-11-kepler-first-tranche-optical-relay-satellites]], [[intel/raw/2026-10-06-axiomspace-arc-orbital-compute-pqc-update]], [[intel/raw/2026-12-16-axiomspace-pqc-live-migration-kepler]] |
 | **Satlyt** | software-only multi-tenant orbital compute; Gemma onboard cut EO downlink > 60% | 3 missions flown; NASA, SDA customers; Transporter-18 Oct 2026 | $8M seed (Oct 2026) | [[intel/raw/2026-10-01-techcrunch-satlyt-8m-seed]] |
 | **Satellogic Merlin** | vertically integrated EO: 1 m, 10-band, 170 km swath; onboard-AI alerts "within 30 min"; ISL cues 50 cm follow-up without a ground station | Merlin.01 launched 2026-10-01; FOC H2 2027 | listed (NASDAQ) | [[intel/raw/2026-10-02-globenewswire-satellogic-merlin-first-launch]] |
 | **Atomic-6** | capacity marketplace + solar/radiator modules | **$3.5M/month per 100 kW rack** — the only public price | — | [[intel/raw/2026-04-13-payload-atomic-6-odc-space-marketplace]] |
@@ -57,6 +61,7 @@ satellites in the four accepted FCC applications, 81% are in the largest one
 | **Lonestar** | sovereign storage / DRaaS, lunar → LEO (StarVault) | Freedom on IM-2 (lander tipped); StarVault Oct 2026 | $6.6M (Jan 2026) | [[intel/raw/2026-04-15-lonestar-starvault-sovereign-storage-leo]] |
 | **Edge Aerospace** (LU) | orbital DC architecture; "only SpaceX could do what ODC folks claim" — positions on downlink relief | **ESA Space Cloud study (May 2026)**; demo payload Mar 2026 | ESA + LU MoD contracts | [[intel/raw/2026-05-05-payload-esa-edge-aerospace-space-cloud]] |
 | **Planetek + AIKO (IT)** | AI-eXpress multi-tenant onboard AI (PolarFire SoC); tenants Eni, IBM, Ubotica | 3 sats, last 2025-11-28 | ESA InCubed | [[intel/raw/2025-11-28-planetek-ai-express-third-satellite]] |
+| **Open Cosmos (UK) + ZAITRA** | Edge Computing Framework: third-party onboard AI apps on OpenConstellation 1.0 EO sats ("Insight Partner Program"); ZAITRA SKAISEN target/cloud filtering | demo 2026-12-21, delivery "in minutes" (unmeasured) | €300M (Open Cosmos); ZAITRA via ESA InCubed | [[intel/raw/2026-12-21-ukspace-open-cosmos-zaitra-onboard-ai]] |
 | **Ubotica (IE)** | CogniSAT platform; Φsat-1 heritage; "insight within 5 min" when a link exists | CogniSAT-6 (2024); NASA JPL demo 2025 | **$11M Series A** (Jun 2026), maritime | [[intel/raw/2026-06-23-spacenews-ubotica-11m-series-a]] |
 | **The Entrant** (fictitious) | in-orbit processing for EO time-to-insight | scenario | — | [[scenario/entrant]] |
 
@@ -76,7 +81,10 @@ curve is moving to COTS GPUs 10–30× more efficient than the FPGA generation.
 
 **Chips.** Nvidia Space-1 / Rubin Space Module (25× H100 inference, late 2028); partners
 Starcloud, Cowboy, Axiom, Kepler, Planet, Sophia — **no European name**
-([[intel/raw/2026-03-17-theregister-nvidia-vera-rubin-space-1]]).
+([[intel/raw/2026-03-17-theregister-nvidia-vera-rubin-space-1]]). *2027-01-01:* Nvidia added
+**GeoNeMo** (2026-12-01), an open toolkit for geospatial agents on Jetson "from Earth to orbit" —
+Planet, Esri, Loft Orbital, Aethero among users, again no European name, no benchmarks
+([[intel/raw/2026-12-01-nvidia-geonemo-geospatial-agents-orbit]]).
 
 **Optical relay (the time-to-insight enabler).** Kepler: 10 × 300 kg relay sats launched
 2026-02-09, **33 satellites launched in total** (cumulative, not a planned constellation size —
@@ -169,3 +177,14 @@ Starcloud's.
   not opened)
 - [ ] 2026-12-19: Kyber Galaxy — no kW, GPU count or mass published; tier A is now SpaceX + Nvidia
   co-designed, while the March partner list (no SpaceX) covers the Space-1 module
+- [ ] 2027-01-01: the "four accepted FCC data-centre applications" count is **contradicted** — a
+  petition decided in DA 26-1400 names five ODC file numbers (fifth: SAT-LOA-20260624-00251); is it
+  Cowboy's "Stampede"? Open the ICFS record
+  ([[intel/raw/2026-12-31-fcc-starcloud-odc-grant]])
+- [ ] 2027-01-01: Starcloud-1 "anomalies" cited by the FCC — nature undisclosed; Starcloud letter of
+  2026-12-21 not opened
+- [ ] 2027-01-01: gap 1 below ("absent as a kW-class operator") is **weakened** — Open Cosmos now
+  hosts third-party onboard AI on a flying European EO fleet
+  ([[intel/raw/2026-12-21-ukspace-open-cosmos-zaitra-onboard-ai]]); fleet size and tenant terms unknown
+- [ ] 2027-01-01: Sophia Space TILE demo reportedly moved to 2028 (tracker snippet, not opened) vs 2027
+  in the June announcement — unconfirmed

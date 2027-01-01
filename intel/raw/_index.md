@@ -4,7 +4,7 @@ tags: [sdc, intel/raw]
 ---
 # intel/raw/ — captures
 
-134 sources, one note per source, captured 2026-10-04 (market search) unless dated otherwise; 4 added by the 2026-W41 sweep (captured 2026-10-05), 4 by the 2026-W42 sweep (captured 2026-10-12) and 13 by the 2026-W51 sweep (captured 2026-12-19). Grouped by primary theme; a note appears once. Raw is *capture*, not reference — cite the wiki.
+141 sources, one note per source, captured 2026-10-04 (market search) unless dated otherwise; 4 added by the 2026-W41 sweep (captured 2026-10-05), 4 by the 2026-W42 sweep (captured 2026-10-12), 13 by the 2026-W51 sweep (captured 2026-12-19) and 7 by the 2026-W53 sweep (captured 2027-01-01). Grouped by primary theme; a note appears once. Raw is *capture*, not reference — cite the wiki.
 
 ## Startups & funding
 
@@ -56,6 +56,8 @@ tags: [sdc, intel/raw]
 - [[intel/raw/2026-11-25-fcc-spacex-starmind-odc-grant|2026-11-25]] · FCC Space Bureau (Order DA 26-1273) — FCC — SpaceX "Starmind" 1M-satellite orbital data-centre system granted in part, deferred in part (above-600 km debris plan, 2033–2040 milestones)
 - [[intel/raw/2026-12-01-yahoo-finance-nvidia-kyber-galaxy-spacex|2026-12-01]] · Yahoo Finance — Yahoo Finance — Nvidia "Kyber Galaxy" orbital AI rack designed with SpaceX, launches from 2027
 - [[intel/raw/2026-12-03-satnews-thales-alenia-cisco-european-odc|2026-12-03]] · SatNews — SatNews — Thales Alenia Space and Cisco team on a European orbital data-centre system (early 2030s)
+- [[intel/raw/2026-12-16-axiomspace-pqc-live-migration-kepler|2026-12-16]] · Axiom Space (press release) — Axiom Space — post-quantum-encrypted AI workload live-migrated between Kepler satellites; NOAA CRADA; service from 2027
+- [[intel/raw/2026-12-31-fcc-starcloud-odc-grant|2026-12-31]] · FCC Space Bureau (Order DA 26-1400) — FCC — Starcloud 88,000-satellite orbital data-centre system granted (600–850 km SSO, 2033–2040 milestones, bond waived, Starcloud-1 anomaly condition)
 
 ## Launch economics
 
@@ -75,6 +77,7 @@ tags: [sdc, intel/raw]
 - [[intel/raw/2026-10-19-carrier-space-spacex-rideshare-price-2027|2026-10-19]] · Carrier Space (blog; primary = SpaceX price API) — SpaceX rideshare price per kg 2023–2027: $7,500/kg for 2027
 - [[intel/raw/2026-11-05-wikipedia-new-glenn-explosion-return-to-flight|2026-11-05]] · Wikipedia — "2026 New Glenn rocket explosion" (living page) — New Glenn return to flight slips to January 2027
 - [[intel/raw/2026-11-13-wikipedia-starship-flight-15|2026-11-13]] · Wikipedia — "Starship flight 15" (living page) — first Starship upper stage caught after orbital flight; 4th flight of 2026
+- [[intel/raw/2026-12-21-wikipedia-starship-flight-16|2026-12-21]] · Wikipedia — "Starship flight 16" (living page) — first flight with both stages caught; 5th and last Starship flight of 2026
 
 ## Sceptics & critiques
 
@@ -85,6 +88,7 @@ tags: [sdc, intel/raw]
 - [[intel/raw/2026-05-11-abi-research-data-centers-in-space-qa|2026-05-11]] · ABI Research (blog) — ABI Research — "Data Centers in Space: Analyst Q&A on Commercial Feasibility and Market Reality"
 - [[intel/raw/2026-06-11-ieee-spectrum-thermodynamics-orbital-data-centers|2026-06-11]] · IEEE Spectrum — IEEE Spectrum — "Why Thermodynamics Rules Future Orbital Data Centers"
 - [[intel/raw/2026-10-22-arxiv-odc-rubin-observatory-impact|2026-10-22]] · arXiv — The Impact of Orbital Data Centers on the NSF-DOE Vera C. Rubin Observatory
+- [[intel/raw/2026-12-17-swf-2026-year-in-review|2026-12-17]] · Secure World Foundation — SWF 2026 Year in Review: ODC mega-filings as the year's sustainability issue (99% disposal on 1M sats = 10,000 failures)
 
 ## Market sizing
 
@@ -142,7 +146,9 @@ tags: [sdc, intel/raw]
 - [[intel/raw/2026-09-29-arxiv-cnes-raw-imagery-onboard-ai|2026-09-29]] · arXiv (OBPDC 2026) — Raw Imagery Impacting Your AI: Should You Care?
 - [[intel/raw/2026-10-02-globenewswire-satellogic-merlin-first-launch|2026-10-02]] · GlobeNewswire (Satellogic press release) — Satellogic — first Merlin launched: onboard-AI alerts within 30 min, ISL cueing of 50 cm follow-up
 - [[intel/raw/2026-10-08-arxiv-phisat2-marine-anomaly-detection|2026-10-08]] · arXiv — Onboard Marine Anomaly Detection on Φsat-2: From Simulation-Based Development to In-Orbit Demonstration
+- [[intel/raw/2026-12-01-nvidia-geonemo-geospatial-agents-orbit|2026-12-01]] · NVIDIA Blog — NVIDIA GeoNeMo: open toolkit for geospatial agents on Jetson, "from Earth to orbit" (no benchmarks)
 - [[intel/raw/2026-12-14-arxiv-ntnu-hypso2-onboard-georeferencing|2026-12-14]] · arXiv (NTNU) — Onboard Georeferencing on a CubeSat: In-Orbit Demonstration Enabling Location-Aware Data Reduction (HYPSO-2)
+- [[intel/raw/2026-12-21-ukspace-open-cosmos-zaitra-onboard-ai|2026-12-21]] · UKspace (relaying Open Cosmos / ZAITRA) — third-party onboard AI apps on Open Cosmos's OpenConstellation 1.0 EO fleet (InCubed-funded)
 
 ## Optical ISL & relay
 
@@ -163,6 +169,7 @@ tags: [sdc, intel/raw]
 - [[intel/raw/2026-06-23-arxiv-hot-ai-cold-space-thermal-crosstalk|2026-06-23]] · arXiv (ACM SIGENERGY Energy Informatics Review 6(2), 2026) — Hot AI in Cold Space: Thermal-Crosstalk-Aware Scheduling for Sustainable Orbital AI Clusters
 - [[intel/raw/2026-08-27-arxiv-turyshev-odc-operations-maintenance|2026-08-27]] · arXiv — Operations, Maintenance, and Industrial Scaling of MW-Class Orbital Data Centers
 - [[intel/raw/2026-09-04-arxiv-tensil-proton-irradiation|2026-09-04]] · arXiv (submitted to IEEE TNS) — Proton Irradiation Characterization of an Open-Source ML Accelerator on a Zynq UltraScale+ MPSoC
+- [[intel/raw/2026-12-14-arxiv-kaist-dual-layer-odc-llm-inference|2026-12-14]] · arXiv (KAIST / Sejong) — Joint Constellation Design for a Dual-Layer Orbital Data Center Providing LLM Inference Services (≤ 224 kg/kW, 215 launches for < 10 MW)
 
 ## Other
 

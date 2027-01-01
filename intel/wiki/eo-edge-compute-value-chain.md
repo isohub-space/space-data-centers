@@ -1,7 +1,7 @@
 ---
 type: concept
 tags: [sdc, intel/wiki, space/eo-edge, space/optical-isl, market/europe, market/defence]
-updated: 2026-12-19
+updated: 2027-01-01
 sources: Europe + literature lanes, 2026-10-04 — see [[intel/raw/_index]]
 ---
 # EO edge compute — the time-to-insight value chain
@@ -127,8 +127,10 @@ orbit on a Nordic CubeSat — the 40–60% range holds for full-scene customers,
 | **Satlyt** (US) | yes, 3 missions | software layer, hardware-agnostic, NASA/SDA customers, > 60% measured | US-only; no European sovereign anchor |
 | **Ubotica** (IE) | yes | Φsat-1 heritage, > 30 EO models, $11M | maritime focus; Myriad-class compute |
 | **Satellogic Merlin** (US/AR) | launched 2026-10-01, FOC H2 2027 | the full chain on its own fleet: onboard AI → ISL cueing → 50 cm follow-up; 30-min alert target; defence "theater" framing | sells its own data, hosts no third parties; latency unmeasured |
-| **Axiom + Kepler** | yes, operational | relay-integrated, SDA optical, Red Hat; node-to-node link and post-quantum crypto pitch (Oct 2026, [[intel/raw/2026-10-06-axiomspace-arc-orbital-compute-pqc-update]]) | general PED and secure sovereign processing, not EO-specific; no workload metrics published |
+| **Axiom + Kepler** | yes, operational | relay-integrated, SDA optical, Red Hat; node-to-node link and post-quantum crypto pitch (Oct 2026, [[intel/raw/2026-10-06-axiomspace-arc-orbital-compute-pqc-update]]); live encrypted workload migrated satellite-to-satellite, NOAA CRADA, service from 2027 (Dec 2026, [[intel/raw/2026-12-16-axiomspace-pqc-live-migration-kepler]]) | general PED and secure sovereign processing, not EO-specific; no workload metrics published |
 | **Planetek AI-eXpress** (IT) | yes, 3 sats | multi-tenant, InCubed-funded, Eni/IBM tenants | FPGA-class compute |
+| **Open Cosmos + ZAITRA** (UK/EU) | yes — third-party app demo on OpenConstellation 1.0 (2026-12-21) | Europe's best-funded small-sat operator hosting partner AI apps (Insight Partner Program); InCubed-funded target/cloud filtering; Φsat-2 heritage | "minutes" unmeasured; no fleet size, saving or price published — [[intel/raw/2026-12-21-ukspace-open-cosmos-zaitra-onboard-ai]] |
+| **Nvidia GeoNeMo** (software, US) | toolkit, no flight named | open geospatial-agent toolkit for Jetson onboard + ground; Planet, Esri, Loft Orbital users | no benchmarks; a commodity layer, not a service — [[intel/raw/2026-12-01-nvidia-geonemo-geospatial-agents-orbit]] |
 | **Edge Aerospace** (LU) | demo | ESA Space Cloud study | architecture, not EO service |
 | **NeuralAgent-led CASAS consortium** (DE; Reflex, Argotec, TESAT, Miratlas) | no — ESA phase-one study (2026-12-16) | decentralised compute-sharing and AI-task orchestration across multi-vendor satellites, ScyLight-funded; Kepler, Airbus, OHB observe | study only, value undisclosed; comms-routing first, not EO products — [[intel/raw/2026-12-16-orbital-wire-esa-casas-neuralagent]] |
 
@@ -159,3 +161,10 @@ orbit on a Nordic CubeSat — the 40–60% range holds for full-scene customers,
   after the mid-October commissioning start
 - [ ] 2026-12-19: ESA CASAS (SWAN testbed, ≥ 5 × 16U) — tenant / partner route for the Entrant's
   service layer; contract value and phase-two timing unknown
+- [ ] 2027-01-01: the hosting platform is being commoditised from two sides — Open Cosmos rents onboard
+  compute to third-party EO apps in Europe and Nvidia gives away an onboard-agent toolkit. Point 5 of §8
+  ("own the service layer") still holds, but the layer has to be **EO models with measured outputs**, not
+  orchestration; is Open Cosmos's Insight Partner Program a cheaper first flight than an own node?
+  ([[intel/raw/2026-12-21-ukspace-open-cosmos-zaitra-onboard-ai]],
+  [[intel/raw/2026-12-01-nvidia-geonemo-geospatial-agents-orbit]])
+- [ ] 2027-01-01: Satellogic Merlin — still no measured latency found at end-2026

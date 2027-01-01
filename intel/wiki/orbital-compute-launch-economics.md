@@ -1,7 +1,7 @@
 ---
 type: concept
 tags: [sdc, intel/wiki, space/orbital-compute, space/launch, economics/cost-model, market/sizing]
-updated: 2026-12-19
+updated: 2027-01-01
 sources: 113 raw captures, 2026-10-04 market search — see [[intel/raw/_index]]
 ---
 # Orbital compute — launch economics and the cost gap
@@ -49,9 +49,9 @@ version but cites **100×** component reuse
 
 | | Assumed by the $200/kg case | Demonstrated (2026-10-04) | Gap |
 |---|---|---|---|
-| Starship flights/yr | 180 | 5 (2025), 4 (2026: F12–F15, last 2026-11-13) → ~4/yr | **36–45×** |
+| Starship flights/yr | 180 | 5 (2025), 5 (2026: F12–F16, last 2026-12-21) → 5/yr | **36×** |
 | Payload per flight | 200 t | ~44 t (F14, 2026-09-28, first orbital deployment) | **4.5×** |
-| Tonnage/yr | ~37,000 t | ~115 t (2026 YTD) | **~320×** |
+| Tonnage/yr | ~37,000 t | ~115 t (2026, F12–F14 only; F15/F16 mass unpublished) | **~320×** (upper bound) |
 | Success rate | — | 5 of 8 flights nominal 2025–26 (62%) | — |
 
 Sources: [[intel/raw/2026-09-28-wikipedia-starship-launch-list-cadence]],
@@ -65,7 +65,10 @@ New Glenn return to flight slipped to January 2027
 ([[intel/raw/2026-11-05-wikipedia-new-glenn-explosion-return-to-flight]]); Neutron's debut moved to
 2027 with no date until Q1 2027 ([[intel/raw/2026-10-15-via-satellite-neutron-delayed-2027]]).
 Flight 15 (2026-11-13) was the first Starship upper stage caught after an orbital flight; its
-booster was lost at sea ([[intel/raw/2026-11-13-wikipedia-starship-flight-15]]).
+booster was lost at sea ([[intel/raw/2026-11-13-wikipedia-starship-flight-15]]). *Update
+2027-01-01:* Flight 16 (2026-12-21, 24 Starlink V3, mass unpublished) was the **first flight with
+both stages caught** — full reuse demonstrated once — and the fifth of 2026, so annual cadence is
+flat at 5 ([[intel/raw/2026-12-21-wikipedia-starship-flight-16]]).
 
 **Small-payload prices are rising, not falling:** Transporter SSO rideshare $5,000/kg (2019)
 → **$7,000/kg (2026)**, +40% in 7 years
@@ -156,7 +159,7 @@ definition.
   bytes not downlinked** ([[intel/wiki/eo-edge-compute-value-chain]]), where the price
   anchor is $420k/kW·yr (Atomic-6), not colocation.
 - **Plan at $7,500/kg (2027 list), not $200/kg.** The $200/kg curve needs 200 t × 180/yr;
-  demonstrated is 44 t × 4/yr. Any plan that only closes at Google's curve is a 2035 plan.
+  demonstrated is 44 t × 5/yr. Any plan that only closes at Google's curve is a 2035 plan.
 - **The GW fight is not the Entrant's.** Every analyst (BCG, ABI, ITIF, JLL, MS, Turyshev)
   converges on ≤100 kW EO/space-native processing for defence/sovereign buyers, 2026–29, as
   the only near-term case.
@@ -171,4 +174,8 @@ definition.
 - [ ] 2026-12-19: heavy alternatives both slipped into 2027 (New Glenn RTF January, Neutron
   undated); Google booked New Glenn for Q1 2029 regardless
   ([[intel/raw/2026-11-19-google-blog-suncatcher-new-glenn-2029]])
+- [ ] 2027-01-01: 2026 closed at 5 Starship flights (F16 on 2026-12-21, both stages caught); the
+  earlier "~4/yr" figure is superseded; F15 and F16 payload masses still unpublished
+  ([[intel/raw/2026-12-21-wikipedia-starship-flight-16]]). New Glenn RTF (January 2027 target) and
+  Transporter-19 (NET February 2027, snippet, not opened) — check next sweep
 - [ ] McKinsey "case for data centers in space" (503 on fetch) — $500/kg threshold unverified
